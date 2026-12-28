@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-28",
+  "reviewer": "ChatGPT · agente auditoria_workbench, segunda revisión de contenido redactado por otro agente",
+  "reviewerType": "ai-assisted",
+  "humanApproval": false,
+  "scope": "Cotejo jurídico individual de preguntas 076–095, claves, todas las alternativas, fundamentos y unidades, contra disposiciones primarias recuperadas de BCN. Se releen versiones corregidas 076–080,084,086,087,089–093,095 antes de fijar cada digest. Aptitud limitada a práctica inicial; no acredita aprobación humana, calibración ni cobertura exhaustiva.",
+  "sourcesConsulted": [
+    "Código Procesal Penal: arts. 6, 12, 59, 93 letra g), 276, 372 y 409; https://www.bcn.cl/leychile/navegar?idNorma=176595",
+    "Código Penal: arts. 2, 4, 9, 10 N° 4, 11 N° 6, 15 N° 2, 69, 70, 75, 361, 362, 391 N° 1, 432, 467, 491 y 492; https://www.bcn.cl/leychile/navegar?idNorma=1984",
+    "Constitución: art. 19 N° 3, inciso final; https://www.bcn.cl/leychile/navegar?idNorma=242302"
+  ],
+  "items": [
+    {
+      "questionId": "aj-regular-20261228-076",
+      "contentVersion": "2",
+      "contentDigestSha256": "a22d5386c5572a5a07568fc107153ff5cb40ff6361797fb33c0d09a537abdbb9",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+      "locator": "art. 276 incisos primero y segundo",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Se contrastó también el inciso segundo para distinguir reducción y exclusión."
+    },
+    {
+      "questionId": "aj-regular-20261228-077",
+      "contentVersion": "2",
+      "contentDigestSha256": "9594aa867231cc024b98eae6762f869f08c95c8e99fee2b6a29f44bbba580bb4",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+      "locator": "art. 372 incisos segundo a cuarto",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Se comprobó el plazo reformado y el supuesto de ampliación; alternativas homogéneas."
+    },
+    {
+      "questionId": "aj-regular-20261228-078",
+      "contentVersion": "2",
+      "contentDigestSha256": "8143f186991720ba14b6e22be90673f075da0ca66392a23cd163bcb9403d3943",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+      "locator": "art. 409",
+      "result": "apta_para_practica_basica",
+      "observation": "Control judicial personal y consentimiento, sin sustituirlos por aceptación de hechos."
+    },
+    {
+      "questionId": "aj-regular-20261228-079",
+      "contentVersion": "2",
+      "contentDigestSha256": "c1116fe26b9681a6d362c33662475647be06d3858e0f9800355c5417a278d4a6",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+      "locator": "art. 59 incisos primero a tercero",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Tercero y excepción restitutoria delimitados; corresponde la sede civil indicada."
+    },
+    {
+      "questionId": "aj-regular-20261228-080",
+      "contentVersion": "2",
+      "contentDigestSha256": "c46311137dca613ce48e76dafa9c5df790355bbd458c25b0d01a53feb144fa2c",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+      "locator": "art. 6 incisos primero y segundo",
+      "result": "apta_para_practica_basica",
+      "observation": "Protección y reparación distinguidas del ejercicio de acciones civiles."
+    },
+    {
+      "questionId": "aj-regular-20261228-081",
+      "contentVersion": "1",
+      "contentDigestSha256": "1ae5d1db6bd04351eddee1297fe50af48e0ea447c602e99d95ea94840783be92",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+      "locator": "art. 12",
+      "result": "apta_para_practica_basica",
+      "observation": "Enumeración íntegra; juez y testigos no adquieren esa calidad por su función."
+    },
+    {
+      "questionId": "aj-regular-20261228-082",
+      "contentVersion": "1",
+      "contentDigestSha256": "a0ecef39c577499ef9bd9d27a45a710c35d81ba1f6ac3eb866161e1c932ea73b",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+      "locator": "art. 93 letra g)",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Diferencia entre silencio y declaración voluntaria correctamente mantenida en las alternativas."
+    },
+    {
+      "questionId": "aj-regular-20261228-083",
+      "contentVersion": "1",
+      "contentDigestSha256": "4c7d23142df878909883bda6936c8e5ccea01ad2b07509af717ac9c5a3b063ca",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+      "locator": "art. 19 N° 3, inciso final",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Mandato de descripción legal cotejado, sin resolver leyes penales en blanco."
+    },
+    {
+      "questionId": "aj-regular-20261228-084",
+      "contentVersion": "2",
+      "contentDigestSha256": "79456e0f671b7d0e4e8d9f1d3db9018bdb02012f5ab145c482af79cf20443647",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+      "locator": "art. 491 inciso primero; contraste art. 492 inciso primero",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Se contrastó además art.492: resultado, causación y negligencia no se confunden."
+    },
+    {
+      "questionId": "aj-regular-20261228-085",
+      "contentVersion": "1",
+      "contentDigestSha256": "de359bc7442d2c70f972348133f1efab9675d5cf84b5520016fef9a1983585dd",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+      "locator": "art. 10 N° 4",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Supuesto limitado a regla general; exige examinar los requisitos faltantes."
+    },
+    {
+      "questionId": "aj-regular-20261228-086",
+      "contentVersion": "2",
+      "contentDigestSha256": "148da203e3269e7d8fc41ad0bc662f14046f5350a9d3a96c9612e9073aa93f46",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+      "locator": "arts. 2 y 4",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Culpa y dolo diferenciados sin extender punición fuera del supuesto especial."
+    },
+    {
+      "questionId": "aj-regular-20261228-087",
+      "contentVersion": "2",
+      "contentDigestSha256": "f50f90ba492e8d2b2d06de56398fed9a1d4de76eff8956654de1af271dd6276e",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+      "locator": "art. 75",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Regla acotada, sin trasladar acumulación o aumento automático."
+    },
+    {
+      "questionId": "aj-regular-20261228-088",
+      "contentVersion": "1",
+      "contentDigestSha256": "49d62ca9af910a1dc6f39695292ae1050fb56f1c1990169e4940321a2ef0615c",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+      "locator": "art. 15 N° 2",
+      "result": "apta_para_practica_basica",
+      "observation": "Clasificación legal expresa distinguida de categorías dogmáticas."
+    },
+    {
+      "questionId": "aj-regular-20261228-089",
+      "contentVersion": "2",
+      "contentDigestSha256": "e035c46b0ffa891429842173cccfc07b5579becb432809cc2ef8d9aba8c267b1",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+      "locator": "arts. 69 y 70",
+      "result": "apta_para_practica_basica",
+      "observation": "Contraste entre arts. 69 y 70: no generalizar el criterio patrimonial de multas."
+    },
+    {
+      "questionId": "aj-regular-20261228-090",
+      "contentVersion": "2",
+      "contentDigestSha256": "088195bd707484ca48e5dfc8e73ef2f8b424c1953c765dbb571684deabcd8d04",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+      "locator": "art. 391 N° 1, circunstancia quinta",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Premeditación conocida tratada como calificante, no requisito de todo homicidio."
+    },
+    {
+      "questionId": "aj-regular-20261228-091",
+      "contentVersion": "2",
+      "contentDigestSha256": "27076940cac29469ff79ea33463c900b2f2c96699cbdbb0e8cc3af0918b952b8",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+      "locator": "arts. 361 y 362",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Edad y autor adulto delimitados; no se importan exigencias adicionales."
+    },
+    {
+      "questionId": "aj-regular-20261228-092",
+      "contentVersion": "2",
+      "contentDigestSha256": "24f8b43d77547cbbc319df7b4d9f90bb41497b958853fc0076d8063150e8eab4",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+      "locator": "art. 432; contraste art. 467 inciso primero",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Tipificación concordante; distractores ya no contienen explicaciones que revelen su descarte."
+    },
+    {
+      "questionId": "aj-regular-20261228-093",
+      "contentVersion": "2",
+      "contentDigestSha256": "0711294ecff1f7f192ed07f2851b20e3fdd1a72ef3035ce2bf6f8c0b4308b514",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+      "locator": "art. 9",
+      "result": "apta_para_practica_basica",
+      "observation": "Regla general de consumación expresamente separada de excepciones legales."
+    },
+    {
+      "questionId": "aj-regular-20261228-094",
+      "contentVersion": "1",
+      "contentDigestSha256": "4bdc7858406259a3f15428c49ede1db922724599ec6851e70d9c2b180907ec3c",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+      "locator": "art. 11 N° 6",
+      "result": "apta_para_practica_basica",
+      "observation": "Atenuante identificada sin calcular automáticamente el efecto penológico."
+    },
+    {
+      "questionId": "aj-regular-20261228-095",
+      "contentVersion": "2",
+      "contentDigestSha256": "82f3d7cc661786b019291960793ec06ea7fa1889cde99a8e7506dd1791cb8e29",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+      "locator": "art. 467 inciso primero",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Secuencia causal y finalidad cotejadas; incumplimiento no sustituye elementos."
+    }
+  ]
+}

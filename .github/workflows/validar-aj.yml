@@ -1,0 +1,55 @@
+name: Validar preparación regular
+on:
+  push:
+    branches: [main]
+    paths: ['aj/**', 'regular/**', 'preparacion/**', 'boveda/**', 'pensamiento-critico/**', 'pf93/**', 'docs/**', 'tests/**', 'scripts/**', 'index.html', 'README.md', '.github/workflows/validar-aj.yml']
+  pull_request:
+    paths: ['aj/**', 'regular/**', 'preparacion/**', 'boveda/**', 'pensamiento-critico/**', 'pf93/**', 'docs/**', 'tests/**', 'scripts/**', 'index.html', 'README.md', '.github/workflows/validar-aj.yml']
+permissions:
+  contents: read
+concurrency:
+  group: aj-quality-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  regular:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Comprobar contenido y segunda revisión
+        run: node scripts/compilar_regular.cjs --check
+      - name: Validar perfil y banco aprobado
+        run: node scripts/validar_regular.cjs
+      - name: Regresiones funcionales
+        run: node --test tests/*.test.cjs preparacion/state.test.cjs regular/content.test.cjs
+      - name: Verificar componentes integrados
+        run: node scripts/verificar_componentes.cjs
+      - name: Verificar sintaxis de la interfaz
+        run: |
+          for file in aj/*.js boveda/*.js; do node --check "$file"; done
+      - name: Instalar navegador de pruebas
+        run: |
+          npm install --ignore-scripts --no-save --package-lock=false playwright@1.62.1
+          npx playwright install --with-deps chromium
+      - name: Probar interacciones de estudiante y revisión
+        run: node tests/browser.cjs
+      - name: Probar diagnóstico, reflexión y repaso diferido
+        run: node tests/learning-browser.cjs
+      - name: Probar casos y entrevista
+        run: node preparacion/browser.test.cjs
+      - name: Probar herramienta integrada y banco real
+        run: node tests/integration-browser.cjs
+      - name: Probar catálogo privado y recuperación de la bóveda
+        run: node tests/vault-browser.cjs
+      - name: Empaquetar herramienta estática
+        run: python scripts/empaquetar.py
+      - name: Probar ZIP extraído sin servidor ni conexión
+        run: node tests/package-browser.cjs
+      - name: Conservar paquete de la revisión comprobada
+        uses: actions/upload-artifact@v4
+        with:
+          name: AJ-preparacion-regular-${{ github.sha }}
+          path: dist/AJ-preparacion-regular.zip
+          if-no-files-found: error

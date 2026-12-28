@@ -1,5 +1,7 @@
 # PF93 — mapa y jerarquía de documentación
 
+> **Referencia editorial histórica PF93.** Desde el 28 de diciembre de 2026, el entrenamiento regular se abre en [`../index.html`](../index.html). Esta carpeta conserva el inventario histórico de 451 preguntas y 109 temas; sus cupos no rigen la selección regular. La interfaz actual es una estación de revisión, no un examen para estudiantes. Las instrucciones técnicas actuales, el control jurídico compartido y las migraciones están descritos en [`../docs/ACTUALIZACION_2026-12-28.md`](../docs/ACTUALIZACION_2026-12-28.md). Las menciones siguientes a la interfaz o a revisión exclusivamente humana describen la etapa anterior; cada nueva revisión debe identificar si es humana o asistida por IA.
+
 Este archivo define qué documento debe consultarse para cada pregunta sobre el proyecto y cómo resolver contradicciones entre documentos antiguos y el estado actual.
 
 ## 1. Documentos vivos

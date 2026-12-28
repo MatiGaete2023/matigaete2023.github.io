@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AJ · Bóveda jurídica</title>
+  <link rel="stylesheet" href="../aj/styles.css"><link rel="stylesheet" href="styles.css">
+  <script defer src="../regular/perfil-regular.v1.js"></script>
+  <script defer src="../aj/approved-bank.js"></script>
+  <script defer src="catalog.js"></script><script defer src="storage.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Saltar al contenido</a>
+  <header class="site-header"><a class="brand" href="../index.html">AJ <span>Preparación regular</span></a>
+    <nav aria-label="Módulos"><a href="../index.html">Preguntas jurídicas</a><a href="../preparacion/index.html">Casos y entrevista</a><a href="../pensamiento-critico/index.html">Pensamiento crítico</a></nav>
+  </header>
+  <main id="content" tabindex="-1">
+    <div class="heading"><p class="eyebrow">Lecturas y temas</p><h1>Bóveda jurídica</h1><p>Relaciona tus notas de Obsidian con el temario y con las preguntas revisadas. El catálogo se guarda en este navegador y conserva los enlaces a tus documentos de Drive.</p></div>
+    <p id="status" role="status" class="muted"></p><p id="error" role="alert" class="notice error" hidden></p>
+    <section class="panel" aria-labelledby="importTitle"><h2 id="importTitle">Tu catálogo personal</h2>
+      <p>Importa el índice preparado desde tu bóveda. Cada nota distingue su tipo, lectura y correspondencia temática. Una nota importada no habilita preguntas para estudiar: el banco exige su revisión jurídica por separado.</p>
+      <label class="file-label">Importar catálogo o respaldo JSON<input id="import" type="file" accept=".json,application/json" disabled></label>
+      <div id="preview" class="restore-preview" hidden><p id="previewText"></p><div class="actions"><button id="apply">Incorporar y conservar versiones anteriores</button><button id="cancel" class="secondary">Cancelar</button></div></div>
+      <div class="actions"><button id="export" class="secondary">Descargar respaldo de la bóveda</button></div>
+      <p class="muted">El respaldo contiene los títulos, notas y enlaces privados de tu catálogo. Guárdalo junto con tus otros respaldos. Esta pantalla no sincroniza Drive automáticamente.</p>
+    </section>
+    <section id="catalogPanel" class="panel" aria-labelledby="catalogTitle" hidden>
+      <h2 id="catalogTitle">Documentos relacionados</h2><p id="catalogInfo"></p><p id="counts" class="notice"></p>
+      <div class="form-grid">
+        <label>Versión del catálogo<select id="version"></select></label>
+        <label>Buscar título o contenido<input id="search" type="search" maxlength="300"></label>
+        <label>Tipo documental<select id="type"><option value="">Todos los tipos</option></select></label>
+        <label>Unidad del temario<select id="topic"><option value="">Todas las unidades</option><option value="unmapped">Sin correspondencia vigente</option></select></label>
+      </div>
+      <p id="resultsInfo" role="status" class="muted"></p><div id="notes"></div>
+      <div class="actions"><button id="more" class="secondary" hidden>Mostrar 50 más</button></div>
+    </section>
+    <footer><p>Las leyes, reglamentos, sentencias, doctrina y actos administrativos conservan su naturaleza documental. Una correspondencia temática no acredita vigencia, corrección jurídica ni cobertura completa de la unidad.</p></footer>
+  </main>
+</body>
+</html>

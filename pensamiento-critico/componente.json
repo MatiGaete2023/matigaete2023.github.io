@@ -1,0 +1,13 @@
+{
+  "component": "WGCTA entrenamiento personal",
+  "version": "2.3.0",
+  "sourceRepository": "MatiGaete2023/wgcta",
+  "sourceCommit": "4d6c3b5b395b7bd6b1d6a1c61b5ae62e8827ce83",
+  "sourcePath": "index.html",
+  "sourceSha256": "01717d9b9cd7c559e330635bd060bc8410456c3db6c571e92aaab7a33bc0817f",
+  "distributedSha256": "c73701a44a72986dfd31438d999fd69113785dc3f48888d71c7472abc9503186",
+  "adaptation": "Solo se agrega navegación de retorno a preguntas jurídicas y casos/entrevista. El banco y la lógica del entrenador se conservan.",
+  "checkedAt": "2026-12-28",
+  "ciRun": "https://github.com/MatiGaete2023/wgcta/actions/runs/52319614450",
+  "purpose": "Práctica personal; sin atribución de banco oficial, baremos ni calibración profesional."
+}

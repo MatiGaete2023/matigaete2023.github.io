@@ -2,8 +2,8 @@
 (function (root) {
   'use strict';
 
-  const SCHEMA_VERSION = 2;
-  const STORAGE_KEY = 'aj-pf93-review-v2';
+  const SCHEMA_VERSION = 3;
+  const STORAGE_KEY = 'aj-pf93-review-v3';
 
   const OPTIONS = Object.freeze({
     juridico: ['pendiente', 'correcto', 'dudoso', 'incorrecto'],
@@ -23,7 +23,7 @@
   });
 
   const LABELS = Object.freeze({
-    revision_humana: 'Revisión humana',
+    revision_humana: 'Revisión pendiente',
     corregir_editorial: 'Corregir editorialmente',
     verificar_juridicamente: 'Verificar jurídicamente',
     aprobada_juridicamente: 'Aprobada jurídicamente',
@@ -189,6 +189,12 @@
       articuloInciso: '',
       criterioInterpretativo: '',
       fechaVerificacion: '',
+      reviewerType: 'human',
+      fuenteUrl: '',
+      fuenteVersion: '',
+      fundamentoDistractores: '',
+      contentSnapshot: '',
+      contentVersion: '',
       updatedAt: null
     };
   }
@@ -199,49 +205,35 @@
     for (const key of ['juridico', 'fuente', 'redaccion', 'distractores', 'dificultad', 'decision']) {
       if (!OPTIONS[key].includes(r[key])) r[key] = base[key];
     }
-    for (const key of ['nota', 'revisor', 'fuenteDetalle', 'articuloInciso', 'criterioInterpretativo', 'fechaVerificacion']) {
+    for (const key of ['nota', 'revisor', 'fuenteDetalle', 'articuloInciso', 'criterioInterpretativo', 'fechaVerificacion', 'reviewerType', 'fuenteUrl', 'fuenteVersion', 'fundamentoDistractores', 'contentSnapshot', 'contentVersion']) {
       r[key] = typeof r[key] === 'string' ? r[key] : '';
     }
     return r;
   }
 
-  function suggestedDecision(review) {
+  function suggestedDecision(review, question) {
     const r = normalizeReview(review);
     if (r.juridico === 'incorrecto') return 'retirada';
     if (r.redaccion === 'corregir' || r.distractores === 'corregir') return 'corregir_editorial';
-    if (r.juridico !== 'correcto' || r.fuente !== 'verificada') return 'verificar_juridicamente';
-    if (r.redaccion === 'apta' && r.distractores === 'aptos') return 'aprobada_juridicamente';
-    return 'revision_humana';
+    const gate = root.AJ_ELIGIBILITY.evaluate(question, r, null, {target:'study', skipDecision:true, quality:root.PF93_EDITORIAL_QUALITY});
+    return gate.eligible ? 'aprobada_juridicamente' : 'verificar_juridicamente';
   }
 
-  function productionGate(review, metrics) {
-    const r = normalizeReview(review);
-    const m = metrics || {};
-    const reasons = [];
-    if (r.juridico !== 'correcto') reasons.push('contenido jurídico no marcado como correcto');
-    if (r.fuente !== 'verificada') reasons.push('fuente no verificada');
-    if (r.redaccion !== 'apta') reasons.push('redacción no apta');
-    if (r.distractores !== 'aptos') reasons.push('distractores no aptos');
-    if (!['adecuada', 'pendiente'].includes(r.dificultad)) reasons.push('dificultad marcada para ajuste');
-    if ((m.responses || 0) < 20) reasons.push('menos de 20 respuestas para calibración');
-    if ((m.responses || 0) >= 20 && Number.isFinite(m.accuracy) && (m.accuracy < 0.20 || m.accuracy > 0.90)) {
-      reasons.push('acierto empírico fuera del rango de alerta 20%-90%');
-    }
-    return { eligible: reasons.length === 0, reasons };
+  function productionGate(review, metrics, question) {
+    return root.AJ_ELIGIBILITY.evaluate(question, normalizeReview(review), metrics, {target:'production', quality:root.PF93_EDITORIAL_QUALITY});
   }
 
-  function nextRecommendedDecision(review, metrics) {
-    const r = normalizeReview(review);
-    const editorial = suggestedDecision(r);
+  function nextRecommendedDecision(review, metrics, question) {
+    const r = normalizeReview(review), editorial = suggestedDecision(r, question);
     if (editorial !== 'aprobada_juridicamente') return editorial;
-    const gate = productionGate(r, metrics);
-    if ((metrics?.responses || 0) < 20) return 'calibracion';
-    return gate.eligible ? 'aprobada_produccion' : 'calibracion';
+    const gate = productionGate({...r,decision:'aprobada_produccion'}, metrics, question);
+    return gate.eligible ? 'aprobada_produccion' : 'aprobada_juridicamente';
   }
 
   function metricsFromHistory(history) {
     const acc = new Map();
     for (const session of Array.isArray(history) ? history : []) {
+      if (session.legacy || ['review','preview'].includes(session.mode)) continue;
       for (const a of Array.isArray(session.answers) ? session.answers : []) {
         if (!a || !a.id) continue;
         if (!acc.has(a.id)) acc.set(a.id, { id: a.id, exposures: 0, responses: 0, correct: 0, omitted: 0, totalMs: 0, choices: [0, 0, 0, 0] });
@@ -272,7 +264,12 @@
     const counts = Object.fromEntries(OPTIONS.decision.map(x => [x, 0]));
     const source = reviews || {};
     for (const q of bank || []) {
-      const d = normalizeReview(source[q.id]).decision;
+      const r = normalizeReview(source[q.id]);
+      let d = r.decision;
+      if (['aprobada_juridicamente','calibracion','aprobada_produccion'].includes(d)) {
+        const gate = root.AJ_ELIGIBILITY.evaluate(q,r,null,{target:'study',quality:root.PF93_EDITORIAL_QUALITY});
+        if (!gate.eligible) d = 'verificar_juridicamente';
+      }
       counts[d]++;
     }
     return counts;
