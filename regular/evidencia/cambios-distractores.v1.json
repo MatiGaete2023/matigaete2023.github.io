@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-28",
+  "changes": [
+    {
+      "id": "aj-regular-20261228-005",
+      "from": "2",
+      "to": "3",
+      "changedAlternatives": [
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-007",
+      "from": "2",
+      "to": "3",
+      "changedAlternatives": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-018",
+      "from": "2",
+      "to": "3",
+      "changedAlternatives": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-019",
+      "from": "2",
+      "to": "3",
+      "changedAlternatives": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-020",
+      "from": "2",
+      "to": "3",
+      "changedAlternatives": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-023",
+      "from": "4",
+      "to": "5",
+      "changedAlternatives": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-027",
+      "from": "2",
+      "to": "3",
+      "changedAlternatives": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-037",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-039",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "A",
+        "C"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-060",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "B"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-062",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-063",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-064",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-066",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-067",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-068",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "B",
+        "localizador"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-069",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "C"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-070",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-072",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "A",
+        "B",
+        "D",
+        "localizador"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-073",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-074",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-076",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-077",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-078",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "B"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-079",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "B"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-080",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-084",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-086",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "A"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-087",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-089",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "B",
+        "C",
+        "localizador"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-090",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-091",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "C"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-092",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-093",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-095",
+      "from": "1",
+      "to": "2",
+      "changedAlternatives": [
+        "C"
+      ]
+    },
+    {
+      "id": "aj-regular-20261228-072",
+      "from": "2",
+      "to": "3",
+      "changedAlternatives": [
+        "explicación y regla interpretativa"
+      ],
+      "reason": "Precisar supuesto del artículo 160 CPP: infracción que impida pleno ejercicio, a solicitud del revisor independiente."
+    }
+  ],
+  "scope": "Confusiones jurídicas plausibles solicitadas en revisión independiente; claves conservadas; localizadores ampliados cuando el fundamento lo exige."
+}

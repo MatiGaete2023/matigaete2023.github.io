@@ -1,0 +1,1543 @@
+{
+  "schemaVersion": 1,
+  "version": "2026-12-28.1",
+  "profileVersion": "2026-12-28.1",
+  "status": "pendiente_segunda_revision_independiente",
+  "notice": "18 preguntas originales; primera revisión jurídica asistida por IA. No se incorporan al banco activo ni se aprueban por el catálogo privado. Falta segunda revisión sustantiva y compilación sobre la versión final.",
+  "counts": {
+    "items": 18,
+    "families": 18
+  },
+  "items": [
+    {
+      "id": "AJO-001",
+      "temasRegulares": [
+        "REG-DCI-01"
+      ],
+      "pregunta": "En una compraventa, el vendedor entiende transferir un vehículo determinado y el comprador entiende adquirir otro vehículo individualizado. Según el artículo 1453, ¿cómo se trata ese desacuerdo sobre la cosa específica?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "Es un error de hecho sobre la identidad de la cosa específica que vicia el consentimiento."
+        },
+        {
+          "id": "B",
+          "text": "Sólo vicia el consentimiento si se prueba además dolo del vendedor."
+        },
+        {
+          "id": "C",
+          "text": "Es un error sobre una cualidad secundaria y exige que el motivo haya sido conocido por la contraparte."
+        },
+        {
+          "id": "D",
+          "text": "Es un error de derecho que no vicia el consentimiento."
+        }
+      ],
+      "respuesta": 0,
+      "explicacion": "El artículo 1453 comprende la discrepancia sobre la identidad de la cosa específica. La pregunta se limita a esa regla y no toma posición sobre discusiones doctrinales relativas a la sanción de ineficacia.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": true,
+          "fundamento": "El artículo 1453 comprende la discrepancia sobre la identidad de la cosa específica. La pregunta se limita a esa regla y no toma posición sobre discusiones doctrinales relativas a la sanción de ineficacia."
+        },
+        {
+          "opcion": "B",
+          "correcta": false,
+          "fundamento": "El artículo 1453 contempla el error sobre identidad sin exigir la concurrencia adicional de dolo."
+        },
+        {
+          "opcion": "C",
+          "correcta": false,
+          "fundamento": "Esa condición pertenece al error sobre otra cualidad del artículo 1454, no al desacuerdo sobre identidad del artículo 1453."
+        },
+        {
+          "opcion": "D",
+          "correcta": false,
+          "fundamento": "La discrepancia recae en la cosa concreta y no en el conocimiento de una norma; no corresponde al artículo 1452."
+        }
+      ],
+      "fuente": {
+        "cita": "Código Civil, arts. 1452, 1453 y 1454",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 1452, 1453 y 1454",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "2",
+      "familiaId": "cc-1453-identidad-cosa",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "art. 1453; DCI-01",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código Civil; arts. 1452, 1453 y 1454; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 1452, 1453 y 1454",
+        "criterioInterpretativo": "El artículo 1453 comprende la discrepancia sobre la identidad de la cosa específica. La pregunta se limita a esa regla y no toma posición sobre discusiones doctrinales relativas a la sanción de ineficacia.",
+        "fundamentoDistractores": "B: El artículo 1453 contempla el error sobre identidad sin exigir la concurrencia adicional de dolo. C: Esa condición pertenece al error sobre otra cualidad del artículo 1454, no al desacuerdo sobre identidad del artículo 1453. D: La discrepancia recae en la cosa concreta y no en el conocimiento de una norma; no corresponde al artículo 1452.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn285514304view1"
+      }
+    },
+    {
+      "id": "AJO-002",
+      "temasRegulares": [
+        "REG-DCI-01"
+      ],
+      "pregunta": "Una persona contrata por una cualidad de la cosa que no es esencial. Esa cualidad fue su motivo principal, y la otra parte conocía ese motivo; después se establece que la cualidad no existía. ¿Qué resulta del artículo 1454, inciso segundo?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "El error sólo puede viciar si la cualidad es esencial, aunque se acrediten los dos hechos indicados."
+        },
+        {
+          "id": "B",
+          "text": "El error puede viciar el consentimiento porque concurren el motivo principal y su conocimiento por la otra parte."
+        },
+        {
+          "id": "C",
+          "text": "Basta cualquier preferencia del contratante, aunque no sea su motivo principal."
+        },
+        {
+          "id": "D",
+          "text": "La cualidad sólo produce efectos si se pactó como una condición suspensiva."
+        }
+      ],
+      "respuesta": 1,
+      "explicacion": "El inciso segundo del artículo 1454 exige conjuntamente que la cualidad sea el principal motivo para contratar y que ese motivo sea conocido por la otra parte. El supuesto da por acreditados ambos elementos.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": false,
+          "fundamento": "El inciso segundo permite que otra cualidad sea relevante si constituye el motivo principal conocido por la contraparte."
+        },
+        {
+          "opcion": "B",
+          "correcta": true,
+          "fundamento": "El inciso segundo del artículo 1454 exige conjuntamente que la cualidad sea el principal motivo para contratar y que ese motivo sea conocido por la otra parte. El supuesto da por acreditados ambos elementos."
+        },
+        {
+          "opcion": "C",
+          "correcta": false,
+          "fundamento": "La norma exige que esa cualidad sea el principal motivo, no una preferencia accesoria."
+        },
+        {
+          "opcion": "D",
+          "correcta": false,
+          "fundamento": "La regla sobre error no exige convertir la cualidad en una modalidad expresa del contrato."
+        }
+      ],
+      "fuente": {
+        "cita": "Código Civil, art. 1454, inciso segundo",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 1454, inciso segundo",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "1",
+      "familiaId": "cc-1454-calidad-accidental-conocida",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "art. 1454, inciso segundo; DCI-01",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código Civil; art. 1454, inciso segundo; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 1454, inciso segundo",
+        "criterioInterpretativo": "El inciso segundo del artículo 1454 exige conjuntamente que la cualidad sea el principal motivo para contratar y que ese motivo sea conocido por la otra parte. El supuesto da por acreditados ambos elementos.",
+        "fundamentoDistractores": "A: El inciso segundo permite que otra cualidad sea relevante si constituye el motivo principal conocido por la contraparte. C: La norma exige que esa cualidad sea el principal motivo, no una preferencia accesoria. D: La regla sobre error no exige convertir la cualidad en una modalidad expresa del contrato.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn285514304view1"
+      }
+    },
+    {
+      "id": "AJO-003",
+      "temasRegulares": [
+        "REG-DCI-01"
+      ],
+      "pregunta": "Se acredita una causa real y lícita de una obligación, pero el documento no la expresa. Sólo por esa omisión, ¿qué conclusión permite el artículo 1467?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "Debe tratarse como causa ilícita hasta que ambas partes la incorporen al documento."
+        },
+        {
+          "id": "B",
+          "text": "La obligación carece necesariamente de causa porque ésta no está escrita."
+        },
+        {
+          "id": "C",
+          "text": "La omisión de expresar la causa no basta para negar la obligación, pues la ley no exige expresarla."
+        },
+        {
+          "id": "D",
+          "text": "La regla sólo admite causa cuando cada parte recibe una contraprestación patrimonial."
+        }
+      ],
+      "respuesta": 2,
+      "explicacion": "El artículo 1467 exige una causa real y lícita, pero no impone expresarla. La pregunta no dispensa otros requisitos de validez ni resuelve un problema de prueba: la existencia y licitud de la causa están acreditadas.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": false,
+          "fundamento": "La falta de expresión no transforma una causa real y lícita en ilícita."
+        },
+        {
+          "opcion": "B",
+          "correcta": false,
+          "fundamento": "La norma distingue la existencia de causa real y lícita de la exigencia de expresarla, que descarta."
+        },
+        {
+          "opcion": "C",
+          "correcta": true,
+          "fundamento": "El artículo 1467 exige una causa real y lícita, pero no impone expresarla. La pregunta no dispensa otros requisitos de validez ni resuelve un problema de prueba: la existencia y licitud de la causa están acreditadas."
+        },
+        {
+          "opcion": "D",
+          "correcta": false,
+          "fundamento": "El propio artículo admite la liberalidad o beneficencia como causa suficiente, por lo que no exige siempre contraprestación."
+        }
+      ],
+      "fuente": {
+        "cita": "Código Civil, art. 1467",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 1467",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "1",
+      "familiaId": "cc-1467-causa-no-expresada",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "art. 1467; DCI-01",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código Civil; art. 1467; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 1467",
+        "criterioInterpretativo": "El artículo 1467 exige una causa real y lícita, pero no impone expresarla. La pregunta no dispensa otros requisitos de validez ni resuelve un problema de prueba: la existencia y licitud de la causa están acreditadas.",
+        "fundamentoDistractores": "A: La falta de expresión no transforma una causa real y lícita en ilícita. B: La norma distingue la existencia de causa real y lícita de la exigencia de expresarla, que descarta. D: El propio artículo admite la liberalidad o beneficencia como causa suficiente, por lo que no exige siempre contraprestación.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn881576563view6"
+      }
+    },
+    {
+      "id": "AJO-004",
+      "temasRegulares": [
+        "REG-DCI-01"
+      ],
+      "pregunta": "Un vicio de nulidad absoluta aparece de manifiesto en el propio contrato sometido a decisión. Ninguna parte ha pedido declararla. ¿Qué regla establece el artículo 1683 para el juez?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "Puede y debe declarar esa nulidad absoluta de oficio cuando aparece de manifiesto en el acto o contrato."
+        },
+        {
+          "id": "B",
+          "text": "Puede hacerlo únicamente si el contrato fue celebrado por un incapaz."
+        },
+        {
+          "id": "C",
+          "text": "Debe esperar a que las partes ratifiquen o rechacen el contrato."
+        },
+        {
+          "id": "D",
+          "text": "Sólo puede declararla si una de las partes la solicita expresamente."
+        }
+      ],
+      "respuesta": 0,
+      "explicacion": "El artículo 1683 ordena la declaración de oficio de la nulidad absoluta manifiesta. El supuesto identifica el tipo de nulidad y su manifestación en el propio acto para no confundirlo con la regla de nulidad relativa.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": true,
+          "fundamento": "El artículo 1683 ordena la declaración de oficio de la nulidad absoluta manifiesta. El supuesto identifica el tipo de nulidad y su manifestación en el propio acto para no confundirlo con la regla de nulidad relativa."
+        },
+        {
+          "opcion": "B",
+          "correcta": false,
+          "fundamento": "El artículo 1683 no limita la declaración de oficio manifiesta a la incapacidad absoluta."
+        },
+        {
+          "opcion": "C",
+          "correcta": false,
+          "fundamento": "La nulidad absoluta no se sanea por ratificación y el precepto no subordina el deber judicial a esa consulta."
+        },
+        {
+          "opcion": "D",
+          "correcta": false,
+          "fundamento": "Esa restricción contradice la facultad y deber de oficio del artículo 1683; la nulidad relativa tiene una regla distinta en el 1684."
+        }
+      ],
+      "fuente": {
+        "cita": "Código Civil, arts. 1683 y 1684",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 1683 y 1684",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "1",
+      "familiaId": "cc-1683-nulidad-absoluta-oficio",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "arts. 1683 y 1684; DCI-01",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código Civil; arts. 1683 y 1684; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 1683 y 1684",
+        "criterioInterpretativo": "El artículo 1683 ordena la declaración de oficio de la nulidad absoluta manifiesta. El supuesto identifica el tipo de nulidad y su manifestación en el propio acto para no confundirlo con la regla de nulidad relativa.",
+        "fundamentoDistractores": "B: El artículo 1683 no limita la declaración de oficio manifiesta a la incapacidad absoluta. C: La nulidad absoluta no se sanea por ratificación y el precepto no subordina el deber judicial a esa consulta. D: Esa restricción contradice la facultad y deber de oficio del artículo 1683; la nulidad relativa tiene una regla distinta en el 1684.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn285514304view2"
+      }
+    },
+    {
+      "id": "AJO-005",
+      "temasRegulares": [
+        "REG-DCI-04"
+      ],
+      "pregunta": "Al aplicar la regla del artículo 2505 a la prescripción adquisitiva de un inmueble contra un título inscrito, ¿qué exige el precepto respecto del título invocado por quien pretende prescribir y del inicio del cómputo?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "Otro título inscrito, y el cómputo sólo empieza desde la inscripción de ese segundo título."
+        },
+        {
+          "id": "B",
+          "text": "Un título inscrito sólo al terminar el plazo, contando antes desde el pago de contribuciones."
+        },
+        {
+          "id": "C",
+          "text": "Un título no inscrito y el cómputo desde su firma, si es anterior a la inscripción vigente."
+        },
+        {
+          "id": "D",
+          "text": "Otro título inscrito, pero siempre contando desde el primer acto material de ocupación."
+        }
+      ],
+      "respuesta": 0,
+      "explicacion": "La pregunta aplica directamente el artículo 2505, sin extender su respuesta a regímenes especiales o discusiones sobre inscripciones que no cumplen su función posesoria. La norma exige otra inscripción y sitúa allí el inicio del tiempo.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": true,
+          "fundamento": "La pregunta aplica directamente el artículo 2505, sin extender su respuesta a regímenes especiales o discusiones sobre inscripciones que no cumplen su función posesoria. La norma exige otra inscripción y sitúa allí el inicio del tiempo."
+        },
+        {
+          "opcion": "B",
+          "correcta": false,
+          "fundamento": "El precepto no fija el inicio en el pago de contribuciones ni permite posponer la inscripción habilitante al final del plazo."
+        },
+        {
+          "opcion": "C",
+          "correcta": false,
+          "fundamento": "El artículo exige otro título inscrito y vincula el inicio a esa inscripción, no a la firma de un título sin inscribir."
+        },
+        {
+          "opcion": "D",
+          "correcta": false,
+          "fundamento": "Acertar en la necesidad del segundo título no permite anticipar el cómputo a la ocupación material."
+        }
+      ],
+      "fuente": {
+        "cita": "Código Civil, art. 2505",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 2505",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "1",
+      "familiaId": "cc-2505-prescripcion-contra-inscripcion",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "art. 2505; DCI-04",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código Civil; art. 2505; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 2505",
+        "criterioInterpretativo": "La pregunta aplica directamente el artículo 2505, sin extender su respuesta a regímenes especiales o discusiones sobre inscripciones que no cumplen su función posesoria. La norma exige otra inscripción y sitúa allí el inicio del tiempo.",
+        "fundamentoDistractores": "B: El precepto no fija el inicio en el pago de contribuciones ni permite posponer la inscripción habilitante al final del plazo. C: El artículo exige otro título inscrito y vincula el inicio a esa inscripción, no a la firma de un título sin inscribir. D: Acertar en la necesidad del segundo título no permite anticipar el cómputo a la ocupación material.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn285514304view4"
+      }
+    },
+    {
+      "id": "AJO-006",
+      "temasRegulares": [
+        "REG-DCI-04"
+      ],
+      "pregunta": "En un juicio posesorio se aplica el artículo 924: la inscripción de los derechos discutidos subsiste y ha durado un año completo. ¿Cómo trata la norma una prueba de posesión que pretende impugnar esa inscripción?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "La admite si consiste en testigos que afirman actos materiales de posesión."
+        },
+        {
+          "id": "B",
+          "text": "Exige que la inscripción haya durado cinco años antes de excluir esa prueba."
+        },
+        {
+          "id": "C",
+          "text": "No la admite, bajo los presupuestos de subsistencia y duración indicados."
+        },
+        {
+          "id": "D",
+          "text": "La admite si los actos materiales invocados comenzaron antes de la inscripción."
+        }
+      ],
+      "respuesta": 2,
+      "explicacion": "El artículo 924 acredita la posesión de derechos inscritos mediante inscripción y excluye la prueba posesoria impugnatoria cuando ésta subsiste y ha durado un año completo. No se está resolviendo una controversia dominical ni la validez de la inscripción.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": false,
+          "fundamento": "La prohibición del artículo 924 no se limita a un medio probatorio particular cuando concurren sus presupuestos."
+        },
+        {
+          "opcion": "B",
+          "correcta": false,
+          "fundamento": "El artículo fija un año completo para esta regla probatoria, no el plazo de prescripción ordinaria de inmuebles."
+        },
+        {
+          "opcion": "C",
+          "correcta": true,
+          "fundamento": "El artículo 924 acredita la posesión de derechos inscritos mediante inscripción y excluye la prueba posesoria impugnatoria cuando ésta subsiste y ha durado un año completo. No se está resolviendo una controversia dominical ni la validez de la inscripción."
+        },
+        {
+          "opcion": "D",
+          "correcta": false,
+          "fundamento": "El artículo 924 no establece esa excepción temporal: subsistente la inscripción y cumplido un año, excluye la prueba de posesión con que se pretenda impugnarla bajo sus presupuestos."
+        }
+      ],
+      "fuente": {
+        "cita": "Código Civil, art. 924",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 924",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "2",
+      "familiaId": "cc-924-prueba-posesion-inscrita",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "art. 924; DCI-04",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código Civil; art. 924; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 924",
+        "criterioInterpretativo": "El artículo 924 acredita la posesión de derechos inscritos mediante inscripción y excluye la prueba posesoria impugnatoria cuando ésta subsiste y ha durado un año completo. No se está resolviendo una controversia dominical ni la validez de la inscripción.",
+        "fundamentoDistractores": "A: La prohibición del artículo 924 no se limita a un medio probatorio particular cuando concurren sus presupuestos. B: El artículo fija un año completo para esta regla probatoria, no el plazo de prescripción ordinaria de inmuebles. D: El artículo 924 no establece esa excepción temporal: subsistente la inscripción y cumplido un año, excluye la prueba de posesión con que se pretenda impugnarla bajo sus presupuestos.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn285514304view3"
+      }
+    },
+    {
+      "id": "AJO-007",
+      "temasRegulares": [
+        "REG-DCI-06"
+      ],
+      "pregunta": "Se pretende conservar la posesión frente a un acto de molestia, sin pérdida de ella. ¿Desde qué hecho y por cuánto tiempo cuenta el artículo 920, inciso primero, la prescripción de esa acción posesoria?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "Seis meses desde el conocimiento de la identidad del perturbador."
+        },
+        {
+          "id": "B",
+          "text": "Un año completo desde la fecha en que el actor comenzó a poseer."
+        },
+        {
+          "id": "C",
+          "text": "Un año completo desde el acto de molestia o embarazo de la posesión."
+        },
+        {
+          "id": "D",
+          "text": "Cinco años desde la pérdida total de la posesión."
+        }
+      ],
+      "respuesta": 2,
+      "explicacion": "Para conservar la posesión, el inciso primero del artículo 920 cuenta un año completo desde la molestia o embarazo. Se separa esta regla de las de recuperación y despojo violento.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": false,
+          "fundamento": "El semestre corresponde a otra tutela, como la restitución por despojo violento del artículo 928; no es la regla del inciso primero del 920."
+        },
+        {
+          "opcion": "B",
+          "correcta": false,
+          "fundamento": "La posesión previa habilitante y la prescripción de la acción son cuestiones distintas; este cómputo parte del acto de perturbación."
+        },
+        {
+          "opcion": "C",
+          "correcta": true,
+          "fundamento": "Para conservar la posesión, el inciso primero del artículo 920 cuenta un año completo desde la molestia o embarazo. Se separa esta regla de las de recuperación y despojo violento."
+        },
+        {
+          "opcion": "D",
+          "correcta": false,
+          "fundamento": "El supuesto es conservación, no recuperación, y el plazo legal aplicado no es de cinco años."
+        }
+      ],
+      "fuente": {
+        "cita": "Código Civil, arts. 918, 920, inciso primero, y 928",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 918, 920, inciso primero, y 928",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "2",
+      "familiaId": "cc-920-conservacion-plazo-inicio",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "art. 920, inciso primero; DCI-06",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código Civil; arts. 918, 920, inciso primero, y 928; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 918, 920, inciso primero, y 928",
+        "criterioInterpretativo": "Para conservar la posesión, el inciso primero del artículo 920 cuenta un año completo desde la molestia o embarazo. Se separa esta regla de las de recuperación y despojo violento.",
+        "fundamentoDistractores": "A: El semestre corresponde a otra tutela, como la restitución por despojo violento del artículo 928; no es la regla del inciso primero del 920. B: La posesión previa habilitante y la prescripción de la acción son cuestiones distintas; este cómputo parte del acto de perturbación. D: El supuesto es conservación, no recuperación, y el plazo legal aplicado no es de cinco años.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn881576563view7"
+      }
+    },
+    {
+      "id": "AJO-008",
+      "temasRegulares": [
+        "REG-DCI-07"
+      ],
+      "pregunta": "En un contrato bilateral, quien atribuye mora a su contraparte no ha cumplido su propia prestación ni se ha allanado a cumplirla en la forma y tiempo debidos. Bajo la regla del artículo 1552, ¿qué consecuencia corresponde examinar?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "El incumplimiento recíproco extingue de pleno derecho las dos obligaciones."
+        },
+        {
+          "id": "B",
+          "text": "La sola reciprocidad de obligaciones pone automáticamente en mora a ambas partes."
+        },
+        {
+          "id": "C",
+          "text": "La interpelación judicial basta para constituir a la contraparte en mora, aunque quien la exige no cumpla ni se allane debidamente."
+        },
+        {
+          "id": "D",
+          "text": "La contraparte no está en mora mientras quien la invoca no cumpla ni se allane debidamente a cumplir."
+        }
+      ],
+      "respuesta": 3,
+      "explicacion": "El artículo 1552 impide atribuir mora mientras quien la invoca no cumpla ni se allane a cumplir en la forma y tiempo debidos. Cumplimiento y allanamiento son vías alternativas, no requisitos acumulativos. El supuesto niega ambas; no se decide una acción resolutoria ni otros conceptos de responsabilidad.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": false,
+          "fundamento": "La regla incide en la mora, sin disponer una extinción automática del vínculo y sus prestaciones."
+        },
+        {
+          "opcion": "B",
+          "correcta": false,
+          "fundamento": "El artículo 1552 precisamente impide esa conclusión mientras la otra parte no cumpla ni se allane debidamente."
+        },
+        {
+          "opcion": "C",
+          "correcta": false,
+          "fundamento": "La interpelación del artículo 1551, número 3, no elimina la regla especial del artículo 1552 para contratos bilaterales."
+        },
+        {
+          "opcion": "D",
+          "correcta": true,
+          "fundamento": "El artículo 1552 contempla como alternativas el cumplimiento y el allanamiento en forma y tiempo debidos; el supuesto niega ambos. No exige cumplir y allanarse acumulativamente."
+        }
+      ],
+      "fuente": {
+        "cita": "Código Civil, arts. 1551, número 3, y 1552",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 1551, número 3, y 1552",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "2",
+      "familiaId": "cc-1552-mora-bilateral",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "art. 1552; DCI-07",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código Civil; arts. 1551, número 3, y 1552; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 1551, número 3, y 1552",
+        "criterioInterpretativo": "El artículo 1552 impide atribuir mora mientras quien la invoca no cumpla ni se allane a cumplir en la forma y tiempo debidos. Cumplimiento y allanamiento son vías alternativas, no requisitos acumulativos. El supuesto niega ambas; no se decide una acción resolutoria ni otros conceptos de responsabilidad.",
+        "fundamentoDistractores": "A: La regla incide en la mora, sin disponer una extinción automática del vínculo y sus prestaciones. B: El artículo 1552 precisamente impide esa conclusión mientras la otra parte no cumpla ni se allane debidamente. C: La interpelación del artículo 1551, número 3, no elimina la regla especial del artículo 1552 para contratos bilaterales.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn285514304view5"
+      }
+    },
+    {
+      "id": "AJO-009",
+      "temasRegulares": [
+        "REG-DCI-08"
+      ],
+      "pregunta": "En la interpretación de un contrato, la intención común de sus partes está claramente acreditada y difiere de una lectura estrictamente literal de ciertas palabras. ¿Qué pauta establece el artículo 1560?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "Preferir la intención individual que una parte afirma haber tenido, aunque no sea común ni esté acreditada."
+        },
+        {
+          "id": "B",
+          "text": "Aplicar siempre el tenor literal, porque el artículo 19 sobre interpretación de la ley gobierna sin distinción los contratos."
+        },
+        {
+          "id": "C",
+          "text": "Dar preferencia a esa intención claramente conocida por sobre la literalidad."
+        },
+        {
+          "id": "D",
+          "text": "Preferir la interpretación favorable al deudor aunque la intención común ya sea clara."
+        }
+      ],
+      "respuesta": 2,
+      "explicacion": "La preferencia del artículo 1560 presupone una intención de los contratantes claramente conocida. El supuesto cumple ese presupuesto y no permite suplirlo con el interés posterior de una sola parte.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": false,
+          "fundamento": "El precepto se refiere a la intención de los contratantes claramente conocida, no a una reserva mental unilateral."
+        },
+        {
+          "opcion": "B",
+          "correcta": false,
+          "fundamento": "Confunde la interpretación legal con la regla específica de interpretación contractual del artículo 1560."
+        },
+        {
+          "opcion": "C",
+          "correcta": true,
+          "fundamento": "La preferencia del artículo 1560 presupone una intención de los contratantes claramente conocida. El supuesto cumple ese presupuesto y no permite suplirlo con el interés posterior de una sola parte."
+        },
+        {
+          "opcion": "D",
+          "correcta": false,
+          "fundamento": "El criterio favorable al deudor del artículo 1566 es subsidiario: exige que no puedan aplicarse las reglas precedentes. No desplaza la intención claramente conocida del artículo 1560."
+        }
+      ],
+      "fuente": {
+        "cita": "Código Civil, arts. 19, 1560 y 1566",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 19, 1560 y 1566",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "2",
+      "familiaId": "cc-1560-intencion-comun-clara",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "art. 1560; DCI-08",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código Civil; arts. 19, 1560 y 1566; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 19, 1560 y 1566",
+        "criterioInterpretativo": "La preferencia del artículo 1560 presupone una intención de los contratantes claramente conocida. El supuesto cumple ese presupuesto y no permite suplirlo con el interés posterior de una sola parte.",
+        "fundamentoDistractores": "A: El precepto se refiere a la intención de los contratantes claramente conocida, no a una reserva mental unilateral. B: Confunde la interpretación legal con la regla específica de interpretación contractual del artículo 1560. D: El criterio favorable al deudor del artículo 1566 es subsidiario: exige que no puedan aplicarse las reglas precedentes. No desplaza la intención claramente conocida del artículo 1560.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn285514304view6"
+      }
+    },
+    {
+      "id": "AJO-010",
+      "temasRegulares": [
+        "REG-DCI-07"
+      ],
+      "pregunta": "Un deudor ofrece al acreedor una cosa distinta de la debida, aunque de mayor valor, y éste no consiente en recibirla. Fuera de una regla especial aplicable, ¿puede el deudor imponerla como pago efectivo?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "No puede ofrecerla nunca, aunque después exista acuerdo del acreedor."
+        },
+        {
+          "id": "B",
+          "text": "No; el pago debe ajustarse a lo debido y el mayor valor de otra cosa no obliga al acreedor a aceptarla."
+        },
+        {
+          "id": "C",
+          "text": "Sí, porque toda prestación de mayor valor satisface legalmente la obligación."
+        },
+        {
+          "id": "D",
+          "text": "Sí, si la cosa ofrecida puede cumplir el mismo uso práctico que la debida."
+        }
+      ],
+      "respuesta": 1,
+      "explicacion": "Los artículos 1568 y 1569 conectan el pago con la prestación debida y su tenor. Se pregunta por la imposición unilateral de otra cosa, sin desconocer un acuerdo posterior o una excepción legal.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": false,
+          "fundamento": "La regla impide obligar al acreedor, no prohíbe que las partes acuerden una forma distinta de satisfacción válida."
+        },
+        {
+          "opcion": "B",
+          "correcta": true,
+          "fundamento": "Los artículos 1568 y 1569 conectan el pago con la prestación debida y su tenor. Se pregunta por la imposición unilateral de otra cosa, sin desconocer un acuerdo posterior o una excepción legal."
+        },
+        {
+          "opcion": "C",
+          "correcta": false,
+          "fundamento": "El artículo 1569 excluye que el igual o mayor valor permita imponer otra cosa al acreedor."
+        },
+        {
+          "opcion": "D",
+          "correcta": false,
+          "fundamento": "La equivalencia de uso no autoriza a imponer una cosa diferente: el artículo 1569 exige conformidad con lo debido, sin perjuicio de acuerdo o regla especial."
+        }
+      ],
+      "fuente": {
+        "cita": "Código Civil, arts. 1568 y 1569",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 1568 y 1569",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "2",
+      "familiaId": "cc-1568-pago-prestacion-debida",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "arts. 1568 y 1569; DCI-07",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código Civil; arts. 1568 y 1569; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 1568 y 1569",
+        "criterioInterpretativo": "Los artículos 1568 y 1569 conectan el pago con la prestación debida y su tenor. Se pregunta por la imposición unilateral de otra cosa, sin desconocer un acuerdo posterior o una excepción legal.",
+        "fundamentoDistractores": "A: La regla impide obligar al acreedor, no prohíbe que las partes acuerden una forma distinta de satisfacción válida. C: El artículo 1569 excluye que el igual o mayor valor permita imponer otra cosa al acreedor. D: La equivalencia de uso no autoriza a imponer una cosa diferente: el artículo 1569 exige conformidad con lo debido, sin perjuicio de acuerdo o regla especial.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn285514304view6"
+      }
+    },
+    {
+      "id": "AJO-011",
+      "temasRegulares": [
+        "REG-DPC-04"
+      ],
+      "pregunta": "El demandado formula una excepción que busca corregir el procedimiento sin afectar el fondo de la acción. ¿Qué categoría contempla expresamente el artículo 303, número 6?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "Una excepción perentoria."
+        },
+        {
+          "id": "B",
+          "text": "Una excepción de las que el artículo 310 permite alegar en estados posteriores del juicio."
+        },
+        {
+          "id": "C",
+          "text": "Una excepción dilatoria."
+        },
+        {
+          "id": "D",
+          "text": "Una excepción mixta de las contempladas en el artículo 304."
+        }
+      ],
+      "respuesta": 2,
+      "explicacion": "El artículo 303, número 6, incluye las excepciones dirigidas a corregir el procedimiento sin afectar el fondo. Se pregunta por la categoría, no por la oportunidad de plantear una excepción concreta.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": false,
+          "fundamento": "El supuesto busca una corrección de procedimiento sin afectar el fondo; no una defensa que enerve la pretensión sustantiva."
+        },
+        {
+          "opcion": "B",
+          "correcta": false,
+          "fundamento": "El artículo 310 regula excepciones determinadas —prescripción, cosa juzgada, transacción y pago en las condiciones legales—; no la categoría general de corrección procedimental del artículo 303, número 6."
+        },
+        {
+          "opcion": "C",
+          "correcta": true,
+          "fundamento": "El artículo 303, número 6, comprende las objeciones de corrección procedimental sin afectar al fondo de la acción."
+        },
+        {
+          "opcion": "D",
+          "correcta": false,
+          "fundamento": "El artículo 304 contempla cosa juzgada y transacción tramitables como dilatorias; no convierte toda objeción correctiva en esa categoría."
+        }
+      ],
+      "fuente": {
+        "cita": "Código de Procedimiento Civil, arts. 303, número 6, 304 y 310",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 303, número 6, 304 y 310",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "2",
+      "familiaId": "cpc-303-correccion-sin-fondo",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "art. 303, número 6; DPC-04",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código de Procedimiento Civil; arts. 303, número 6, 304 y 310; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 303, número 6, 304 y 310",
+        "criterioInterpretativo": "El artículo 303, número 6, incluye las excepciones dirigidas a corregir el procedimiento sin afectar el fondo. Se pregunta por la categoría, no por la oportunidad de plantear una excepción concreta.",
+        "fundamentoDistractores": "A: El supuesto busca una corrección de procedimiento sin afectar el fondo; no una defensa que enerve la pretensión sustantiva. B: El artículo 310 regula excepciones determinadas —prescripción, cosa juzgada, transacción y pago en las condiciones legales—; no la categoría general de corrección procedimental del artículo 303, número 6. D: El artículo 304 contempla cosa juzgada y transacción tramitables como dilatorias; no convierte toda objeción correctiva en esa categoría.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn881576563view0"
+      }
+    },
+    {
+      "id": "AJO-012",
+      "temasRegulares": [
+        "REG-DPC-04"
+      ],
+      "pregunta": "En un juicio ordinario civil ya contestado, pero antes de la citación para sentencia de primera instancia, el demandado quiere alegar por escrito prescripción. ¿Qué permite el artículo 310 respecto de esa oportunidad?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "Permite alegarla en ese estado, respetando el límite anterior a la citación y la tramitación que corresponda."
+        },
+        {
+          "id": "B",
+          "text": "Permite reservarla para después de la sentencia de primera instancia sin límite alguno."
+        },
+        {
+          "id": "C",
+          "text": "La rechaza necesariamente porque sólo podía oponerse en la contestación."
+        },
+        {
+          "id": "D",
+          "text": "Sólo permite alegarla antes de que la causa se reciba a prueba."
+        }
+      ],
+      "respuesta": 0,
+      "explicacion": "El artículo 310 incluye la prescripción entre las excepciones que pueden oponerse después de la contestación, pero exige alegación escrita antes de la citación para sentencia en primera instancia. La fase probatoria puede determinar su tramitación, sin suprimir esta posibilidad.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": true,
+          "fundamento": "El artículo 310 incluye la prescripción entre las excepciones que pueden oponerse después de la contestación, pero exige alegación escrita antes de la citación para sentencia en primera instancia. La fase probatoria puede determinar su tramitación, sin suprimir esta posibilidad."
+        },
+        {
+          "opcion": "B",
+          "correcta": false,
+          "fundamento": "La regla fija expresamente un límite anterior a la citación en primera instancia, además del de segunda instancia."
+        },
+        {
+          "opcion": "C",
+          "correcta": false,
+          "fundamento": "El artículo 310 establece para la prescripción una oportunidad excepcional más amplia."
+        },
+        {
+          "opcion": "D",
+          "correcta": false,
+          "fundamento": "El propio artículo 310 contempla que se formule después de recibida la causa a prueba, con tramitación incidental y resolución reservada para definitiva; el límite de primera instancia indicado es la citación para sentencia."
+        }
+      ],
+      "fuente": {
+        "cita": "Código de Procedimiento Civil, art. 310",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 310",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "2",
+      "familiaId": "cpc-310-prescripcion-oportunidad",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "art. 310; DPC-04",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código de Procedimiento Civil; art. 310; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 310",
+        "criterioInterpretativo": "El artículo 310 incluye la prescripción entre las excepciones que pueden oponerse después de la contestación, pero exige alegación escrita antes de la citación para sentencia en primera instancia. La fase probatoria puede determinar su tramitación, sin suprimir esta posibilidad.",
+        "fundamentoDistractores": "B: La regla fija expresamente un límite anterior a la citación en primera instancia, además del de segunda instancia. C: El artículo 310 establece para la prescripción una oportunidad excepcional más amplia. D: El propio artículo 310 contempla que se formule después de recibida la causa a prueba, con tramitación incidental y resolución reservada para definitiva; el límite de primera instancia indicado es la citación para sentencia.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn881576563view1"
+      }
+    },
+    {
+      "id": "AJO-013",
+      "temasRegulares": [
+        "REG-DPC-05"
+      ],
+      "pregunta": "Una parte quiere modificar los hechos controvertidos fijados en la resolución que recibe la causa a prueba. Según el artículo 319, ¿qué vía y plazo corresponden, incluyendo la eventual apelación?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "Reposición dentro de tercero día, con apelación posterior autónoma si se rechaza."
+        },
+        {
+          "id": "B",
+          "text": "Reposición dentro de quinto día y apelación en ambos efectos."
+        },
+        {
+          "id": "C",
+          "text": "Apelación directa dentro de quinto día, sin necesidad de reposición."
+        },
+        {
+          "id": "D",
+          "text": "Reposición dentro de tercero día; la apelación sólo puede deducirse en subsidio y se concede en el efecto devolutivo."
+        }
+      ],
+      "respuesta": 3,
+      "explicacion": "El régimen especial del artículo 319 permite agregar, eliminar o modificar los hechos mediante reposición en tercero día. La apelación es subsidiaria de esa reposición y sólo devolutiva.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": false,
+          "fundamento": "Coincide en el plazo, pero desconoce que la apelación debe interponerse subsidiariamente, no como recurso autónomo posterior."
+        },
+        {
+          "opcion": "B",
+          "correcta": false,
+          "fundamento": "Confunde el plazo especial de tres días y atribuye un efecto suspensivo que la norma no concede."
+        },
+        {
+          "opcion": "C",
+          "correcta": false,
+          "fundamento": "El artículo 319 exige subsidiariedad respecto de la reposición para impugnar esta resolución."
+        },
+        {
+          "opcion": "D",
+          "correcta": true,
+          "fundamento": "El régimen especial del artículo 319 permite agregar, eliminar o modificar los hechos mediante reposición en tercero día. La apelación es subsidiaria de esa reposición y sólo devolutiva."
+        }
+      ],
+      "fuente": {
+        "cita": "Código de Procedimiento Civil, arts. 318 y 319",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 318 y 319",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "1",
+      "familiaId": "cpc-319-recursos-auto-prueba",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "arts. 318 y 319; DPC-05",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código de Procedimiento Civil; arts. 318 y 319; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 318 y 319",
+        "criterioInterpretativo": "El régimen especial del artículo 319 permite agregar, eliminar o modificar los hechos mediante reposición en tercero día. La apelación es subsidiaria de esa reposición y sólo devolutiva.",
+        "fundamentoDistractores": "A: Coincide en el plazo, pero desconoce que la apelación debe interponerse subsidiariamente, no como recurso autónomo posterior. B: Confunde el plazo especial de tres días y atribuye un efecto suspensivo que la norma no concede. C: El artículo 319 exige subsidiariedad respecto de la reposición para impugnar esta resolución.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn881576563view2"
+      }
+    },
+    {
+      "id": "AJO-014",
+      "temasRegulares": [
+        "REG-DPC-05"
+      ],
+      "pregunta": "Fuera del régimen especial de documentos acompañados a la demanda, se presenta durante el juicio un instrumento privado atribuido a la parte contraria y se pone en su conocimiento bajo el apercibimiento legal. ¿Qué plazo y objeciones contempla el artículo 346, número 3, para evitar el reconocimiento tácito por silencio?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "Ocho días para alegar falsedad o falta de integridad."
+        },
+        {
+          "id": "B",
+          "text": "Seis días para alegar falsedad o falta de integridad del instrumento, en los términos del precepto."
+        },
+        {
+          "id": "C",
+          "text": "Tres días para alegar falsedad o falta de integridad."
+        },
+        {
+          "id": "D",
+          "text": "Hasta la sentencia definitiva para objetarlo, porque el apercibimiento no produce preclusión."
+        }
+      ],
+      "respuesta": 1,
+      "explicacion": "El artículo 346, número 3, exige poner el documento en conocimiento bajo apercibimiento y contempla seis días para alegar falsedad o falta de integridad. El supuesto excluye la regla del artículo 255 para documentos de la demanda.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": false,
+          "fundamento": "El plazo del artículo 346, número 3, es de seis días; ocho corresponde a otro contexto, como el término probatorio incidental."
+        },
+        {
+          "opcion": "B",
+          "correcta": true,
+          "fundamento": "El artículo 346, número 3, exige poner el documento en conocimiento bajo apercibimiento y contempla seis días para alegar falsedad o falta de integridad. El supuesto excluye la regla del artículo 255 para documentos de la demanda."
+        },
+        {
+          "opcion": "C",
+          "correcta": false,
+          "fundamento": "Aunque identifica los motivos de objeción, reduce a tres días el plazo especial de seis que fija el numeral."
+        },
+        {
+          "opcion": "D",
+          "correcta": false,
+          "fundamento": "La regla impone un plazo específico y vincula el silencio al reconocimiento tácito, no una oportunidad indefinida."
+        }
+      ],
+      "fuente": {
+        "cita": "Código de Procedimiento Civil, arts. 255 y 346, número 3",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 255 y 346, número 3",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "2",
+      "familiaId": "cpc-346-reconocimiento-tacito",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "art. 346, número 3; DPC-05",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código de Procedimiento Civil; arts. 255 y 346, número 3; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "arts. 255 y 346, número 3",
+        "criterioInterpretativo": "El artículo 346, número 3, exige poner el documento en conocimiento bajo apercibimiento y contempla seis días para alegar falsedad o falta de integridad. El supuesto excluye la regla del artículo 255 para documentos de la demanda.",
+        "fundamentoDistractores": "A: El plazo del artículo 346, número 3, es de seis días; ocho corresponde a otro contexto, como el término probatorio incidental. C: Aunque identifica los motivos de objeción, reduce a tres días el plazo especial de seis que fija el numeral. D: La regla impone un plazo específico y vincula el silencio al reconocimiento tácito, no una oportunidad indefinida.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn881576563view3"
+      }
+    },
+    {
+      "id": "AJO-015",
+      "temasRegulares": [
+        "REG-DPC-07"
+      ],
+      "pregunta": "Un incidente civil necesita prueba y no se aplica ampliación por diligencias fuera del lugar del juicio. ¿Qué término probatorio y oportunidad para presentar la nómina de testigos establece el artículo 90?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "Ocho días de prueba y nómina el último día del término."
+        },
+        {
+          "id": "B",
+          "text": "Veinte días de prueba y nómina dentro de los cinco primeros días."
+        },
+        {
+          "id": "C",
+          "text": "Ocho días de prueba y presentación de la nómina dentro de los dos primeros días."
+        },
+        {
+          "id": "D",
+          "text": "Tres días de prueba y nómina al contestar el traslado del incidente."
+        }
+      ],
+      "respuesta": 2,
+      "explicacion": "El artículo 90 dispone ocho días de prueba y una carga temprana de presentar la nómina dentro de los dos primeros. Se excluye del supuesto la ampliación excepcional para diligencias fuera del lugar del juicio.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": false,
+          "fundamento": "El término total es correcto, pero la nómina debe acompañarse dentro de sus dos primeros días."
+        },
+        {
+          "opcion": "B",
+          "correcta": false,
+          "fundamento": "Traslada al incidente plazos del régimen ordinario y no los fijados por el artículo 90."
+        },
+        {
+          "opcion": "C",
+          "correcta": true,
+          "fundamento": "El artículo 90 dispone ocho días de prueba y una carga temprana de presentar la nómina dentro de los dos primeros. Se excluye del supuesto la ampliación excepcional para diligencias fuera del lugar del juicio."
+        },
+        {
+          "opcion": "D",
+          "correcta": false,
+          "fundamento": "Confunde el traslado incidental con el término probatorio y su oportunidad especial para la lista de testigos."
+        }
+      ],
+      "fuente": {
+        "cita": "Código de Procedimiento Civil, art. 90, incisos primero y segundo",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 90, incisos primero y segundo",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "1",
+      "familiaId": "cpc-90-prueba-incidental",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "art. 90, incisos primero y segundo; DPC-07",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código de Procedimiento Civil; art. 90, incisos primero y segundo; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 90, incisos primero y segundo",
+        "criterioInterpretativo": "El artículo 90 dispone ocho días de prueba y una carga temprana de presentar la nómina dentro de los dos primeros. Se excluye del supuesto la ampliación excepcional para diligencias fuera del lugar del juicio.",
+        "fundamentoDistractores": "A: El término total es correcto, pero la nómina debe acompañarse dentro de sus dos primeros días. B: Traslada al incidente plazos del régimen ordinario y no los fijados por el artículo 90. D: Confunde el traslado incidental con el término probatorio y su oportunidad especial para la lista de testigos.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn881576563view4"
+      }
+    },
+    {
+      "id": "AJO-016",
+      "temasRegulares": [
+        "REG-DPC-09"
+      ],
+      "pregunta": "Una acción no tiene otra regla procedimental especial y, por su naturaleza, necesita tramitación rápida para ser eficaz. ¿Qué procedimiento permite aplicar el inciso primero del artículo 680?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "El procedimiento sumario por la sola preferencia del demandante, sin justificar la naturaleza de la acción."
+        },
+        {
+          "id": "B",
+          "text": "Siempre el juicio ordinario, porque el sumario sólo procede en una enumeración cerrada."
+        },
+        {
+          "id": "C",
+          "text": "El procedimiento sumario, por concurrir la necesidad de rapidez y la falta de otra regla especial."
+        },
+        {
+          "id": "D",
+          "text": "El juicio ordinario, salvo que ambas partes acuerden utilizar el sumario."
+        }
+      ],
+      "respuesta": 2,
+      "explicacion": "El inciso primero del artículo 680 establece una cláusula general de procedencia del sumario cuando no exista otra regla especial y la acción requiera rapidez para su eficacia. No basta alegar conveniencia personal.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": false,
+          "fundamento": "La regla exige la necesidad de tramitación rápida derivada de la naturaleza de la acción, no sólo la preferencia del actor."
+        },
+        {
+          "opcion": "B",
+          "correcta": false,
+          "fundamento": "El inciso primero contiene una cláusula general adicional a la enumeración del mismo artículo."
+        },
+        {
+          "opcion": "C",
+          "correcta": true,
+          "fundamento": "El inciso primero del artículo 680 establece una cláusula general de procedencia del sumario cuando no exista otra regla especial y la acción requiera rapidez para su eficacia. No basta alegar conveniencia personal."
+        },
+        {
+          "opcion": "D",
+          "correcta": false,
+          "fundamento": "La procedencia descrita en el inciso primero del artículo 680 se funda en la ley y en la naturaleza de la acción; no exige acuerdo de ambas partes para optar por el sumario."
+        }
+      ],
+      "fuente": {
+        "cita": "Código de Procedimiento Civil, art. 680, inciso primero",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 680, inciso primero",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "2",
+      "familiaId": "cpc-680-necesidad-rapidez",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "art. 680, inciso primero; DPC-09",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código de Procedimiento Civil; art. 680, inciso primero; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 680, inciso primero",
+        "criterioInterpretativo": "El inciso primero del artículo 680 establece una cláusula general de procedencia del sumario cuando no exista otra regla especial y la acción requiera rapidez para su eficacia. No basta alegar conveniencia personal.",
+        "fundamentoDistractores": "A: La regla exige la necesidad de tramitación rápida derivada de la naturaleza de la acción, no sólo la preferencia del actor. B: El inciso primero contiene una cláusula general adicional a la enumeración del mismo artículo. D: La procedencia descrita en el inciso primero del artículo 680 se funda en la ley y en la naturaleza de la acción; no exige acuerdo de ambas partes para optar por el sumario.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn881576563view5"
+      }
+    },
+    {
+      "id": "AJO-017",
+      "temasRegulares": [
+        "REG-DPC-08"
+      ],
+      "pregunta": "En un juicio civil subsiste una medida precautoria, pero se acredita que desapareció el peligro que pretendía evitar. Según el artículo 301, ¿qué corresponde respecto de su mantenimiento?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "Mantenerla necesariamente hasta la sentencia ejecutoriada, aunque ya no exista peligro."
+        },
+        {
+          "id": "B",
+          "text": "Hacerla cesar, por el carácter provisional de estas medidas y la desaparición del peligro."
+        },
+        {
+          "id": "C",
+          "text": "Mantenerla porque la resolución que la concedió impide revisar sus presupuestos."
+        },
+        {
+          "id": "D",
+          "text": "Hacerla cesar sólo si, además de desaparecer el peligro, se otorga una caución suficiente."
+        }
+      ],
+      "respuesta": 1,
+      "explicacion": "El artículo 301 hace cesar las precautorias cuando desaparece el peligro o se otorgan cauciones suficientes. La pregunta utiliza el primer supuesto y no exige acumular ambas circunstancias.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": false,
+          "fundamento": "La provisionalidad permite y exige el cese al desaparecer el peligro; no impone mantenerla hasta el término del litigio."
+        },
+        {
+          "opcion": "B",
+          "correcta": true,
+          "fundamento": "El artículo 301 hace cesar las precautorias cuando desaparece el peligro o se otorgan cauciones suficientes. La pregunta utiliza el primer supuesto y no exige acumular ambas circunstancias."
+        },
+        {
+          "opcion": "C",
+          "correcta": false,
+          "fundamento": "El artículo 301 descarta esa inmutabilidad: el cambio de presupuestos justifica su cese."
+        },
+        {
+          "opcion": "D",
+          "correcta": false,
+          "fundamento": "El artículo 301 enuncia causas alternativas de cese: desaparición del peligro u otorgamiento de cauciones suficientes. No exige acumularlas."
+        }
+      ],
+      "fuente": {
+        "cita": "Código de Procedimiento Civil, art. 301",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 301",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "2",
+      "familiaId": "cpc-301-provisionalidad-precautorias",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "art. 301; DPC-08",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código de Procedimiento Civil; art. 301; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 301",
+        "criterioInterpretativo": "El artículo 301 hace cesar las precautorias cuando desaparece el peligro o se otorgan cauciones suficientes. La pregunta utiliza el primer supuesto y no exige acumular ambas circunstancias.",
+        "fundamentoDistractores": "A: La provisionalidad permite y exige el cese al desaparecer el peligro; no impone mantenerla hasta el término del litigio. C: El artículo 301 descarta esa inmutabilidad: el cambio de presupuestos justifica su cese. D: El artículo 301 enuncia causas alternativas de cese: desaparición del peligro u otorgamiento de cauciones suficientes. No exige acumularlas.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn156538276view1"
+      }
+    },
+    {
+      "id": "AJO-018",
+      "temasRegulares": [
+        "REG-DPC-04"
+      ],
+      "pregunta": "Notificada la demanda y antes de la contestación, el actor introduce una ampliación conforme al artículo 261. ¿Cómo incide en la notificación y en el término para contestar?",
+      "opciones": [
+        {
+          "id": "A",
+          "text": "Sólo debe notificarse si el demandado consiente expresamente en la modificación."
+        },
+        {
+          "id": "B",
+          "text": "La ampliación siempre obliga a iniciar un proceso separado con un rol distinto."
+        },
+        {
+          "id": "C",
+          "text": "Se trata como demanda nueva para notificarla, y el término para contestar la demanda primitiva corre desde esa notificación."
+        },
+        {
+          "id": "D",
+          "text": "Basta agregarla al expediente sin notificar, manteniéndose íntegro el cómputo anterior."
+        }
+      ],
+      "respuesta": 2,
+      "explicacion": "El artículo 261 autoriza ampliaciones o rectificaciones en ese momento y dispone su tratamiento como demanda nueva para notificar. Sólo desde la nueva diligencia corre el término para contestar la primitiva demanda.",
+      "explicacionOpciones": [
+        {
+          "opcion": "A",
+          "correcta": false,
+          "fundamento": "La necesidad de notificar y el nuevo cómputo derivan de la ley, no de una aceptación de la contraparte."
+        },
+        {
+          "opcion": "B",
+          "correcta": false,
+          "fundamento": "La ficción de demanda nueva está limitada a los efectos de notificación previstos en el artículo; no ordena un juicio separado."
+        },
+        {
+          "opcion": "C",
+          "correcta": true,
+          "fundamento": "El artículo 261 autoriza ampliaciones o rectificaciones en ese momento y dispone su tratamiento como demanda nueva para notificar. Sólo desde la nueva diligencia corre el término para contestar la primitiva demanda."
+        },
+        {
+          "opcion": "D",
+          "correcta": false,
+          "fundamento": "El artículo 261 exige tratar la modificación como demanda nueva para la notificación y altera el inicio del término."
+        }
+      ],
+      "fuente": {
+        "cita": "Código de Procedimiento Civil, art. 261",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+        "version": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 261",
+        "verificada": true,
+        "revisadaEn": "2026-12-28"
+      },
+      "contentVersion": "1",
+      "familiaId": "cpc-261-modificacion-demanda-notificacion",
+      "dificultad": "media",
+      "difficultyOrigin": "editorial",
+      "tipo": "alternativa",
+      "origin": "ampliación temática a partir de corpus personal y contraste normativo",
+      "coverageScope": "art. 261; DPC-04",
+      "review": {
+        "decision": "aprobada_juridicamente",
+        "juridico": "correcto",
+        "fuente": "verificada",
+        "redaccion": "apta",
+        "distractores": "aptos",
+        "dificultad": "adecuada",
+        "revisor": "ChatGPT · revisión jurídica asistida por IA (agente de fuentes)",
+        "reviewerType": "ai-assisted",
+        "fechaVerificacion": "2026-12-28",
+        "fuenteDetalle": "Código de Procedimiento Civil; art. 261; contraste del supuesto, clave y fundamento de cada alternativa.",
+        "fuenteUrl": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+        "fuenteVersion": "Texto consolidado de Ley Chile consultado el 28-12-2026; preceptos individualizados cotejados con la copia documental disponible.",
+        "articuloInciso": "art. 261",
+        "criterioInterpretativo": "El artículo 261 autoriza ampliaciones o rectificaciones en ese momento y dispone su tratamiento como demanda nueva para notificar. Sólo desde la nueva diligencia corre el término para contestar la primitiva demanda.",
+        "fundamentoDistractores": "A: La necesidad de notificar y el nuevo cómputo derivan de la ley, no de una aceptación de la contraparte. B: La ficción de demanda nueva está limitada a los efectos de notificación previstos en el artículo; no ordena un juicio separado. D: El artículo 261 exige tratar la modificación como demanda nueva para la notificación y altera el inicio del término.",
+        "difficultyBasis": "Aplicación de una regla legal delimitada a un supuesto original; dificultad editorial, sin calibración poblacional.",
+        "humanApproval": false,
+        "independentReviewStatus": "pendiente",
+        "evidenceRef": "turn156538276view0"
+      }
+    }
+  ]
+}

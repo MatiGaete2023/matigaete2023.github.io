@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-28",
+  "reviewer": "ChatGPT · agente principal; revisión independiente de la redacción del agente de fuentes",
+  "reviewerType": "ai-assisted",
+  "humanApproval": false,
+  "scope": "Comprobación de texto, clave, distractores, explicación y correspondencia temática de los primeros 28 ítems. No valida psicometría ni cobertura conceptual completa de unidades.",
+  "sourcesConsulted": [
+    "Código Civil:1545,1546,1698,1699",
+    "Código Orgánico de Tribunales:10,108,109,110",
+    "Código Procesal Penal:4,7,8,9",
+    "Constitución:3,6,7,8",
+    "Código Penal:3,7,8,18",
+    "Código de Procedimiento Civil:158,160,170",
+    "Ley19.880:11,41,50"
+  ],
+  "items": [
+    {
+      "questionId": "aj-regular-20261228-001",
+      "contentVersion": "3",
+      "contentDigestSha256": "e44927dc7608a2cc76bc0b0e20a0d7fb6fcdd56fac44338d446153cabe14306f",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+      "locator": "art. 1545",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional. Se distingue dejar sin efecto el contrato de su nulidad."
+    },
+    {
+      "questionId": "aj-regular-20261228-002",
+      "contentVersion": "2",
+      "contentDigestSha256": "6dc5b5ca24a900e28a1cdfe17bb42b6ca6d020a966042a9948ccb610c4416803",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+      "locator": "art. 1546",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-003",
+      "contentVersion": "2",
+      "contentDigestSha256": "9a238da134bafe8016c65156ce6bcaae941f55fd3fc48c53bfcd600160b87c2d",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+      "locator": "art. 1698, inciso1",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-004",
+      "contentVersion": "2",
+      "contentDigestSha256": "0b93dd17b4cd28a05f57078ab7d21ab81fc08811bd3dd9a927ef78193970b390",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+      "locator": "art. 1699",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-005",
+      "contentVersion": "3",
+      "contentDigestSha256": "9911beec3ba74366c2bad87d2bf712a2c190c491baa31ebc55f1afc11e76ef8c",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=25563",
+      "locator": "art. 10, inciso2",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional. Distractores sustituidos y vueltos a revisar para exigir una distinción jurídica pertinente."
+    },
+    {
+      "questionId": "aj-regular-20261228-006",
+      "contentVersion": "2",
+      "contentDigestSha256": "dfe63917e2989243a2102483ef52f3dd6597825c0a85ea2b70baff824a6dafdd",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=25563",
+      "locator": "art. 108",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-007",
+      "contentVersion": "3",
+      "contentDigestSha256": "9a151a1d1b7754bb3f91a740ab8d31d30d9777153821e25d97296fae9bb76bff",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=25563",
+      "locator": "art. 109",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional. Distractores sustituidos y vueltos a revisar para exigir una distinción jurídica pertinente."
+    },
+    {
+      "questionId": "aj-regular-20261228-008",
+      "contentVersion": "2",
+      "contentDigestSha256": "440cf1f46b0dad7b6e4e4dd29eca2fb556c45a4f44ca3825dcf2c0b217146358",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=25563",
+      "locator": "art. 110",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-009",
+      "contentVersion": "2",
+      "contentDigestSha256": "925646a4657583e8a7dc96371e626a92f2a7c3edd1eb701ab6ba95999a19c323",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+      "locator": "art. 4",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-010",
+      "contentVersion": "2",
+      "contentDigestSha256": "260576b9fc86c7aa8f12241c8174a7e71a20e5de190c1ea8e89dc008f41ebbf0",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+      "locator": "art. 7, incisos1 y 2",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-011",
+      "contentVersion": "2",
+      "contentDigestSha256": "3e237ab17a1682705f71e84f64ca2a0f5cee7c541f59c7646b3573a6397fa1ff",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+      "locator": "art. 8, inciso1",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-012",
+      "contentVersion": "2",
+      "contentDigestSha256": "75212e3a979f1b571c071471b7a487af150a5ee262eb26ec4084f4a2202e9788",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+      "locator": "art. 9, incisos1 y 2",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-013",
+      "contentVersion": "2",
+      "contentDigestSha256": "d8377dd6525170f2290652e115502fa8199b28362af7a1de1f28d9b0583215c4",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+      "locator": "art. 3, incisos1 y 2",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-014",
+      "contentVersion": "2",
+      "contentDigestSha256": "a1f439754345a78130ce083a62a29a3be57dc7bd8207753a39ed97a50820994d",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+      "locator": "art. 7, inciso1",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-015",
+      "contentVersion": "2",
+      "contentDigestSha256": "b807481256033fcd9d6af6b4211d2e19eae41324892477dfe9f2f6d69a31462b",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+      "locator": "art. 6, inciso2",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-016",
+      "contentVersion": "2",
+      "contentDigestSha256": "3e66e05c20d85726d71df22621f8f49db0d2bc0f4e834740186afb01dca1cbd8",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+      "locator": "art. 8, inciso2",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-017",
+      "contentVersion": "2",
+      "contentDigestSha256": "6b5e84199435f407c6fde4d611ac82f91ec217448bbe9334a4a51ef3ad977ee1",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+      "locator": "art. 7, inciso2",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-018",
+      "contentVersion": "3",
+      "contentDigestSha256": "23e544646e0eef7aa9f38f4cd366033466f652813abb3f45bc116df19dd5b7ba",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+      "locator": "art. 18, inciso2",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional. Distractores sustituidos y vueltos a revisar para exigir una distinción jurídica pertinente."
+    },
+    {
+      "questionId": "aj-regular-20261228-019",
+      "contentVersion": "3",
+      "contentDigestSha256": "e5c01f72ee427c9e347629b27ae38d56b730003c588e4e2c22dda42e29bba2b8",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+      "locator": "art. 3",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional. Distractores sustituidos y vueltos a revisar para exigir una distinción jurídica pertinente."
+    },
+    {
+      "questionId": "aj-regular-20261228-020",
+      "contentVersion": "3",
+      "contentDigestSha256": "7039a2f1de8e493d61c72d5b87c5a48fc10fc4dfdccfd7f43e6d580d3c01a8c0",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+      "locator": "art. 8, inciso1",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional. Distractores sustituidos y vueltos a revisar para exigir una distinción jurídica pertinente."
+    },
+    {
+      "questionId": "aj-regular-20261228-021",
+      "contentVersion": "2",
+      "contentDigestSha256": "98584f7f4f9512b38e5ca3057af993e1dfc7a6d15a4c6f39555dadabdd1b3b08",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=8767373",
+      "locator": "art. 158, inciso2",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-022",
+      "contentVersion": "2",
+      "contentDigestSha256": "7ee884b02a298df6a7ca5b7c5f89c003de8c3b64bbb94fab7663445e8552978c",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=8767373",
+      "locator": "art. 160",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-023",
+      "contentVersion": "5",
+      "contentDigestSha256": "757c9f7bc5e9313acd3922503a31b6fda6079df053c0d769fce7c70abec6a6d4",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=8767373",
+      "locator": "art. 170, números 4 y 5",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional. Distractores sustituidos y vueltos a revisar para exigir una distinción jurídica pertinente. CPC 170 N° 4 y 5: texto revisado con «hecho o de derecho» y equidad subsidiaria."
+    },
+    {
+      "questionId": "aj-regular-20261228-024",
+      "contentVersion": "2",
+      "contentDigestSha256": "6010c62f570338986071d0a706c1777169269732f1f6dcd4c278ba16ad91144f",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=8767373",
+      "locator": "art. 170, número 6",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-025",
+      "contentVersion": "2",
+      "contentDigestSha256": "b381a7e00ed9c701adac87d51e6bd36137e67a8d39639d814a991b36a5c830e3",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=210676",
+      "locator": "art. 11, inciso1",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-026",
+      "contentVersion": "2",
+      "contentDigestSha256": "efed760f85b4b4e1262ff2d0c9c415e5b47beaf7f57a80a76f4d97942ee53689",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=210676",
+      "locator": "art. 11, inciso2",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    },
+    {
+      "questionId": "aj-regular-20261228-027",
+      "contentVersion": "3",
+      "contentDigestSha256": "b06be264ea9d28c2d88af4804eba40491f6d1ab7f405aa835fe731675cf882e3",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=210676",
+      "locator": "art. 41, inciso4",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional. Distractores sustituidos y vueltos a revisar para exigir una distinción jurídica pertinente."
+    },
+    {
+      "questionId": "aj-regular-20261228-028",
+      "contentVersion": "2",
+      "contentDigestSha256": "7c370fcd2dcb5779726df67242e1bf82506f946e93e5062285d98e3bc5157c38",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=210676",
+      "locator": "art. 50",
+      "result": "apta_para_practica_basica",
+      "observation": "Clave única, supuesto y rechazo de distractores contrastados con las disposiciones primarias indicadas. Aptitud para práctica inicial; dificultad editorial sin validación poblacional."
+    }
+  ],
+  "finalized": true,
+  "digestSpec": "SHA256 de JSON canónico UTF-8, claves ordenadas, sin ASCII escaping ni espacios: id,contentVersion,pregunta,opciones,respuesta,explicacion,explicacionOpciones,fuente,temasRegulares"
+}

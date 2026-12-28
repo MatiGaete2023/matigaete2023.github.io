@@ -1,5 +1,7 @@
 # PF93 — banco jurídico para revisión humana
 
+> **Referencia editorial histórica PF93.** Desde el 28 de diciembre de 2026, el entrenamiento regular se abre en [`../index.html`](../index.html). Esta carpeta conserva el inventario histórico de 451 preguntas y 109 temas; sus cupos no rigen la selección regular. La interfaz actual es una estación de revisión, no un examen para estudiantes. Las instrucciones técnicas actuales, el control jurídico compartido y las migraciones están descritos en [`../docs/ACTUALIZACION_2026-12-28.md`](../docs/ACTUALIZACION_2026-12-28.md). Las menciones siguientes a la interfaz o a revisión exclusivamente humana describen la etapa anterior; cada nueva revisión debe identificar si es humana o asistida por IA.
+
 Esta carpeta contiene la línea de desarrollo vigente del simulador para preparación del Programa de Formación especial de la Academia Judicial. El producto está diseñado para transformar un **banco de cobertura editorial** en un subconjunto jurídicamente revisado, calibrado y apto para producción.
 
 > Estado actual: cobertura y depuración editorial completas; verificación jurídica humana en curso. Para cifras vigentes, consultar [`ESTADO_PROYECTO.md`](ESTADO_PROYECTO.md).

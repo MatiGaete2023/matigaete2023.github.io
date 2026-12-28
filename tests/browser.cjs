@@ -1,0 +1,58 @@
+/* Integration tests use synthetic questions and isolated browser profiles only.
+ * Never write these fixture reviews into the shipped question bank.
+ */
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),http=require('node:http');
+const {chromium}=require(process.env.AJ_PLAYWRIGHT_MODULE||'playwright');
+const {bank,profile}=require('./fixtures.cjs');
+const root=path.resolve(__dirname,'..'),results=[];
+const mime={'.html':'text/html;charset=utf-8','.js':'text/javascript;charset=utf-8','.json':'application/json;charset=utf-8','.css':'text/css;charset=utf-8'};
+const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http://localhost'),relative=decodeURIComponent(url.pathname).replace(/^\//,''),file=path.resolve(root,relative||'index.html');if(!file.startsWith(root+path.sep))throw new Error('path');const actual=fs.statSync(file).isDirectory()?path.join(file,'index.html'):file;res.writeHead(200,{'Content-Type':mime[path.extname(actual)]||'application/octet-stream'});res.end(fs.readFileSync(actual));}catch(_){res.writeHead(404);res.end('Not found');}});
+async function run(){
+  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));const origin='http://127.0.0.1:'+server.address().port;
+  let args=[];if(process.env.AJ_PORTABLE_CHROMIUM_MODULE){const portable=(await import(process.env.AJ_PORTABLE_CHROMIUM_MODULE)).default;args=portable.args;}
+  const browser=await chromium.launch({headless:true,executablePath:process.env.AJ_CHROMIUM_EXECUTABLE||undefined,args});
+  async function pageFor({count=90,storage={},blockWrites=false,real=false}={}){
+    const context=await browser.newContext({acceptDownloads:true}),page=await context.newPage(),errors=[];page.on('pageerror',error=>errors.push(error.message));page.on('dialog',dialog=>dialog.accept());
+    if(!real){await page.route('**/regular/perfil-regular.v1.js',route=>route.fulfill({contentType:'text/javascript',body:'globalThis.AJ_REGULAR_PROFILE='+JSON.stringify(profile)+';'}));await page.route('**/aj/approved-bank.js',route=>route.fulfill({contentType:'text/javascript',body:'globalThis.AJ_APPROVED_BANK='+JSON.stringify(bank(count))+';'}));}
+    await page.addInitScript(({data,blocked})=>{if(location.protocol==='http:'){for(const[key,value]of Object.entries(data))if(localStorage.getItem(key)===null)localStorage.setItem(key,JSON.stringify(value));if(blocked)Storage.prototype.setItem=function(){throw new DOMException('Synthetic quota','QuotaExceededError');};}},{data:storage,blocked:blockWrites});
+    return{context,page,errors};
+  }
+  async function record(name,action){await action();results.push({test:name,status:'passed'});console.log('PASS '+name);}
+  try {
+    await record('perfil real y recursos cargan sin errores',async()=>{const{context,page,errors}=await pageFor({real:true});await page.goto(origin);await page.waitForSelector('#bankCount');assert.match(await page.locator('#profileLabel').innerText(),/regular/i);assert.deepEqual(errors,[]);await context.close();});
+    await record('28 preguntas permiten práctica y bloquean simulación de 90',async()=>{const{context,page,errors}=await pageFor({count:28});await page.goto(origin);assert.equal(await page.locator('#start').isDisabled(),false);await page.selectOption('#mode','exam');assert.equal(await page.locator('#start').isDisabled(),true);assert.match(await page.locator('#selectionNote').innerText(),/28 familias/);assert.deepEqual(errors,[]);await context.close();});
+    await record('examen ciego, cambio, revisita, reanudación y cierre',async()=>{
+      const{context,page,errors}=await pageFor();await page.goto(origin);await page.selectOption('#mode','exam');await page.click('#start');
+      const texts=await page.locator('#options .option').allTextContents();await page.locator('#options .option').nth(1).click();
+      assert.equal(await page.locator('#options .correct,#options .incorrect,#options .answer-label').count(),0);assert.equal((await page.locator('#feedback').innerText()).trim(),'');
+      await page.click('#next');await page.locator('#options .option').nth(0).click();await page.click('#previous');assert.deepEqual(await page.locator('#options .option').allTextContents(),texts);
+      await page.locator('#options .option').nth(2).click();const before=await page.evaluate(()=>JSON.parse(localStorage.getItem('aj-regular-v7')).current);const id=before.order[0];assert.notEqual(before.questions[id].choice,before.questions[id].firstChoice);assert.equal(before.questions[id].changes,1);
+      await page.reload();await page.click('#continue');assert.deepEqual(await page.locator('#options .option').allTextContents(),texts);assert.equal(await page.locator('#options .correct').count(),0);
+      await page.click('#finish');const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('aj-regular-v7')));assert.equal(saved.history.length,1);assert.equal(saved.history[0].omitted,88);assert.equal(saved.history[0].answers.reduce((n,a)=>n+a.activeMs,0),saved.history[0].activeMs);assert.equal(saved.current,null);
+      const downloadPromise=page.waitForEvent('download');await page.click('#exportJson');const downloaded=await downloadPromise,backup=JSON.parse(fs.readFileSync(await downloaded.path(),'utf8'));assert.equal(backup.store.history.length,1);
+      await page.locator('#importFile').setInputFiles({name:'same-backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(backup))});await page.waitForSelector('#restorePreview:not(.hidden)');assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('aj-regular-v7')).history.length),1);await page.click('#applyRestore');assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('aj-regular-v7')).history.length),1);
+      await page.locator('#importFile').setInputFiles({name:'future.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({...backup,version:99}))});await page.waitForFunction(()=>document.getElementById('notice').textContent.includes('no admitidos'));assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('aj-regular-v7')).history.length),1);assert.deepEqual(errors,[]);await context.close();
+    });
+    await record('restaurar ajustes cambia controles y la siguiente sesión',async()=>{
+      const{context,page,errors}=await pageFor({count:28});await page.goto(origin);
+      const payload=await page.evaluate(()=>{const state=AJ_ENGINE.blankStore();state.settings={mode:'mini',area:'area2',topic:'TEST-U2',count:5};return AJ_ENGINE.exportBackup(state,AJ_APPROVED_BANK,AJ_REGULAR_PROFILE);});
+      await page.locator('#importFile').setInputFiles({name:'settings.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(payload))});await page.waitForSelector('#restorePreview:not(.hidden)');await page.click('#applyRestore');
+      assert.equal(await page.locator('#mode').inputValue(),'mini');assert.equal(await page.locator('#area').inputValue(),'area2');assert.equal(await page.locator('#topic').inputValue(),'TEST-U2');await page.click('#start');
+      const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('aj-regular-v7')));assert.equal(saved.current.mode,'mini');assert.equal(saved.settings.area,'area2');assert.equal(saved.settings.topic,'TEST-U2');assert.deepEqual(errors,[]);await context.close();
+    });
+    await record('historial v5 conservado y migración idempotente al recargar',async()=>{const legacy={schema:5,history:[{id:'legacy',answers:[]}],favorites:['old'],current:{bankHash:'incompatible',order:['missing']}},{context,page,errors}=await pageFor({storage:{'aj-simulador-v5':legacy}});await page.goto(origin);await page.reload();const stored=await page.evaluate(()=>({old:JSON.parse(localStorage.getItem('aj-simulador-v5')),now:JSON.parse(localStorage.getItem('aj-regular-v7'))}));assert.deepEqual(stored.old,legacy);assert.equal(stored.now.history.length,1);assert.equal(stored.now.current,null);assert.equal(stored.now.recoveries.length,1);assert.deepEqual(errors,[]);await context.close();});
+    await record('fallo de almacenamiento visible con respaldo aún disponible',async()=>{const{context,page,errors}=await pageFor({count:2,blockWrites:true});await page.goto(origin);await page.click('#start');await page.locator('#options .option').first().click();assert.match(await page.locator('#notice').innerText(),/No se pudo guardar/);const pending=page.waitForEvent('download');await page.click('#exportJson');const downloaded=await pending,backup=JSON.parse(fs.readFileSync(await downloaded.path(),'utf8'));assert.ok(backup.store.current);assert.deepEqual(errors,[]);await context.close();});
+    await record('revisor migra v1 sin recursión ni pérdida de antecedentes',async()=>{const old={reviews:{'pf93-dco-01-01':{decision:'corregir',note:'Fixture legacy'}},history:[{answers:[]}]},{context,page,errors}=await pageFor({storage:{'aj-pf93-review-v1':old},real:true});await page.goto(origin+'/pf93/revision.html');await page.reload();const data=await page.evaluate(()=>({old:JSON.parse(localStorage.getItem('aj-pf93-review-v1')),current:JSON.parse(localStorage.getItem('aj-pf93-review-v3'))}));assert.deepEqual(data.old,old);assert.equal(Object.keys(data.current.reviews).length,1);assert.equal(data.current.history.length,1);assert.deepEqual(errors,[]);await context.close();});
+    await record('revisor exige vínculo explícito y no confunde práctica con producción',async()=>{
+      const{context,page,errors}=await pageFor({real:true});await page.goto(origin+'/pf93/revision.html');await page.click('#start');
+      for(const[id,value]of Object.entries({rvJuridico:'correcto',rvFuente:'verificada',rvRedaccion:'apta',rvDistractores:'aptos',rvDificultad:'adecuada',rvDecision:'aprobada_juridicamente',rvReviewerType:'ai-assisted'}))await page.selectOption('#'+id,value);
+      for(const[id,value]of Object.entries({rvRevisor:'TEST browser, no revisión real',rvFecha:'2026-12-28',rvFuenteDetalle:'Fixture para probar el gate, no aprobación jurídica',rvArticulo:'TEST-1',rvFuenteUrl:'https://example.invalid/test',rvFuenteVersion:'TEST',rvFundamentoDistractores:'Justificación ficticia para comprobar que el campo se exige.'}))await page.fill('#'+id,value);
+      await page.click('#saveReview');assert.equal(await page.evaluate(()=>Object.keys(JSON.parse(localStorage.getItem('aj-pf93-review-v3')).reviews).length),0);
+      await page.check('#rvConfirmVersion');await page.click('#saveReview');assert.equal(await page.evaluate(()=>Object.keys(JSON.parse(localStorage.getItem('aj-pf93-review-v3')).reviews).length),1);assert.equal(await page.locator('#approveProduction').isDisabled(),true);
+      const pending=page.waitForEvent('download');await page.click('#exportReviewGlobal');const downloaded=await pending,backup=JSON.parse(fs.readFileSync(await downloaded.path(),'utf8'));assert.ok(Array.isArray(backup.history));assert.equal(backup.format,'aj-editorial-backup');assert.deepEqual(errors,[]);await context.close();
+    });
+    await record('diseño móvil mantiene alternativas y controles dentro del viewport',async()=>{const{context,page,errors}=await pageFor({count:3});await page.setViewportSize({width:390,height:844});await page.goto(origin);await page.click('#start');assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);assert.equal(await page.locator('#options button').count(),4);assert.deepEqual(errors,[]);await context.close();});
+    console.log(JSON.stringify({browser:await browser.version(),results},null,2));
+  } finally {await browser.close();await new Promise(resolve=>server.close(resolve));}
+}
+run().catch(error=>{console.error(error);server.close();process.exitCode=1;});

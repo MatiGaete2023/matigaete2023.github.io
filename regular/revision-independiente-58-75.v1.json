@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-28",
+  "reviewer": "ChatGPT — auditoría del simulador AJ; segunda revisión independiente del autor del lote",
+  "reviewerType": "ai-assisted",
+  "humanApproval": false,
+  "scope": "18 ítems 058–075: cotejo de clave, supuesto, cuatro alternativas, fundamentos y correspondencia con la unidad regular, frente al texto consolidado de Ley Chile consultado el 28-12-2026.",
+  "limitations": "Aptitud para práctica básica con dificultad editorial baja. No constituye revisión humana, calibración psicométrica, acreditación de cobertura completa de los subtemas ni reproducción de preguntas oficiales.",
+  "corrections": "Se releyeron las versiones corregidas de 060,062,063,064,066,067,068,069,070,072,073,074. Se sustituyeron distractores ajenos a la materia por confusiones jurídicas, se precisaron fuentes adicionales y la presunción del artículo 160 CPP.",
+  "items": [
+    {
+      "questionId": "aj-regular-20261228-058",
+      "contentVersion": "1",
+      "contentDigestSha256": "0b9856da589f0af51545f3797f4ee7f7fd7eff7b199c8aa0991f04cd08027d0f",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=25563",
+      "locator": "art. 5 inciso segundo",
+      "result": "apta_para_practica_basica",
+      "observation": "Clasificación orgánica concordante; las alternativas describen categorías distintas del juzgado de garantía."
+    },
+    {
+      "questionId": "aj-regular-20261228-059",
+      "contentVersion": "1",
+      "contentDigestSha256": "cccdf32f5a3c14ce476120a453fc58b22fab5836211278d4045cf48fa655e8f4",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=25563",
+      "locator": "art. 320",
+      "result": "apta_para_practica_basica",
+      "observation": "Obligaciones de abstención concordantes; el supuesto excluye una audiencia regularmente convocada."
+    },
+    {
+      "questionId": "aj-regular-20261228-060",
+      "contentVersion": "2",
+      "contentDigestSha256": "766b554529284502519d56c421475741cf21db9312c064cf15b750baad2a405c",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=25563",
+      "locator": "art. 195 N° 1",
+      "result": "apta_para_practica_basica",
+      "observation": "Ser parte configura la implicancia indicada; territorio y amistad no explican el supuesto."
+    },
+    {
+      "questionId": "aj-regular-20261228-061",
+      "contentVersion": "1",
+      "contentDigestSha256": "24d448a783fa511a6dcbe63281c07c843880376e8225d584f39e712b389be180",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+      "locator": "art. 64 inciso primero",
+      "result": "apta_para_practica_basica",
+      "observation": "Fatalidad delimitada a actos de parte; el efecto no depende de una declaración posterior."
+    },
+    {
+      "questionId": "aj-regular-20261228-062",
+      "contentVersion": "2",
+      "contentDigestSha256": "53f9aebb5da8f64e8294736e3512c234423f7310adb1d7eb4c4ee131026b6cd5",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+      "locator": "art. 177",
+      "result": "apta_para_practica_basica",
+      "observation": "Triple identidad completa; cada distractor omite uno de sus requisitos."
+    },
+    {
+      "questionId": "aj-regular-20261228-063",
+      "contentVersion": "2",
+      "contentDigestSha256": "09bcbf826ad0265a366b2e4fcb6155f4011b4145313183ebd9b0eca878cdcc75",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+      "locator": "art. 254 N° 4 y N° 5",
+      "result": "apta_para_practica_basica",
+      "observation": "Defecto petitorio identificado; otros requisitos legales de la demanda no lo subsanan."
+    },
+    {
+      "questionId": "aj-regular-20261228-064",
+      "contentVersion": "2",
+      "contentDigestSha256": "b602cd4151f6463eac0e7b06d06f9b6382f2a81de9ef9dde55a7a17b99ab5bff",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+      "locator": "art. 82",
+      "result": "apta_para_practica_basica",
+      "observation": "Cuestión accesoria con audiencia y sin trámite especial: corresponde el régimen incidental."
+    },
+    {
+      "questionId": "aj-regular-20261228-065",
+      "contentVersion": "1",
+      "contentDigestSha256": "0eff9d0a21131150a36f34cfd212144b808d0d2eeabc675ec65e516eb3fc680d",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+      "locator": "art. 290",
+      "result": "apta_para_practica_basica",
+      "observation": "Medida expresamente enumerada; su finalidad cautelar no equivale a resolver el fondo."
+    },
+    {
+      "questionId": "aj-regular-20261228-066",
+      "contentVersion": "2",
+      "contentDigestSha256": "6ac4457342aec81778c37a7b57547a54070216874b9c3cd705de1edf92ecba2d",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+      "locator": "art. 434 N° 1",
+      "result": "apta_para_practica_basica",
+      "observation": "Sentencia interlocutoria firme comprendida; no requiere el reconocimiento propio de determinados instrumentos privados."
+    },
+    {
+      "questionId": "aj-regular-20261228-067",
+      "contentVersion": "2",
+      "contentDigestSha256": "03194e8e4460ff49bf2aaa9f771724e2d06b7fbdbd92ac97c0ab7602a2ca0510",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+      "locator": "art. 186",
+      "result": "apta_para_practica_basica",
+      "observation": "Definición expresa de apelación; no se afirma que toda resolución sea apelable."
+    },
+    {
+      "questionId": "aj-regular-20261228-068",
+      "contentVersion": "2",
+      "contentDigestSha256": "11a8dd43adb6c8b718b6dff089171e4ecb9002a8e682d60d44dff6d40cab6225",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+      "locator": "arts. 38 y 39",
+      "result": "apta_para_practica_basica",
+      "observation": "Efectos por notificación legal; consentimiento y firmeza correctamente distinguidos."
+    },
+    {
+      "questionId": "aj-regular-20261228-069",
+      "contentVersion": "2",
+      "contentDigestSha256": "43187b8771a28ca29afdf8499ffb5cd6bc1da1c7de8ba2aa3a615816227399b5",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+      "locator": "art. 83 inciso final",
+      "result": "apta_para_practica_basica",
+      "observation": "La extensión depende de conexión, no de mera cronología ni de invalidación total automática."
+    },
+    {
+      "questionId": "aj-regular-20261228-070",
+      "contentVersion": "2",
+      "contentDigestSha256": "5107e99883e984964600f059e966bbad471e06979c592eccfefb7f37ee0174b3",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+      "locator": "art. 229",
+      "result": "apta_para_practica_basica",
+      "observation": "Comunicación de formalización distinguida del cierre, la acusación y la solicitud de una diligencia."
+    },
+    {
+      "questionId": "aj-regular-20261228-071",
+      "contentVersion": "1",
+      "contentDigestSha256": "d8bbef3f1488404aea9d9478f8cf030e777badf83f830f358ad48e1c0fd9dbd2",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+      "locator": "art. 122",
+      "result": "apta_para_practica_basica",
+      "observation": "Necesidad subsistente y fundamentación judicial concordantes; no se inventa un mecanismo de revisión específico."
+    },
+    {
+      "questionId": "aj-regular-20261228-072",
+      "contentVersion": "3",
+      "contentDigestSha256": "f3db7d9b8eb044b09f4a7444f0fee2c8006094368eab7b947911acdb5ef97ce7",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+      "locator": "arts. 159 y 160",
+      "result": "apta_para_practica_basica",
+      "observation": "Perjuicio reparable sólo mediante nulidad; presunción del artículo 160 delimitada al impedimento del pleno ejercicio."
+    },
+    {
+      "questionId": "aj-regular-20261228-073",
+      "contentVersion": "2",
+      "contentDigestSha256": "e3aa3deb2bb372ac519fc3548a65bc7f5f276ce0fbc4d8c391780baa865c98b5",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+      "locator": "art. 237 inciso primero",
+      "result": "apta_para_practica_basica",
+      "observation": "Acuerdo del imputado insustituible por otras voluntades; se reservan los demás requisitos legales."
+    },
+    {
+      "questionId": "aj-regular-20261228-074",
+      "contentVersion": "2",
+      "contentDigestSha256": "1256abaf9afc7908b5ba9e3d4ccb25814399853d6705c0456293e05a536cfb9f",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+      "locator": "art. 248 letra b)",
+      "result": "apta_para_practica_basica",
+      "observation": "Presupuesto de la letra b); se distinguen las restantes actuaciones legales posibles al cierre."
+    },
+    {
+      "questionId": "aj-regular-20261228-075",
+      "contentVersion": "1",
+      "contentDigestSha256": "6ddc6c7b50b65286f87f77e8eefeb9d009b72934a3d539111672811d1a878330",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+      "locator": "art. 297",
+      "result": "apta_para_practica_basica",
+      "observation": "Valoración libre con límites racionales y fundamentación; se descartan convicción inexplicada y tarifa por testigos."
+    }
+  ]
+}

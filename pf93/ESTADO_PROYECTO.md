@@ -1,5 +1,7 @@
 # PF93 — estado actual del proyecto
 
+> **Referencia editorial histórica PF93.** Desde el 28 de diciembre de 2026, el entrenamiento regular se abre en [`../index.html`](../index.html). Esta carpeta conserva el inventario histórico de 451 preguntas y 109 temas; sus cupos no rigen la selección regular. La interfaz actual es una estación de revisión, no un examen para estudiantes. Las instrucciones técnicas actuales, el control jurídico compartido y las migraciones están descritos en [`../docs/ACTUALIZACION_2026-12-28.md`](../docs/ACTUALIZACION_2026-12-28.md). Las menciones siguientes a la interfaz o a revisión exclusivamente humana describen la etapa anterior; cada nueva revisión debe identificar si es humana o asistida por IA.
+
 Última actualización documental: 9 de septiembre de 2026.  
 Estado técnico de referencia: último run CI verde posterior a L12/L13 y a la auditoría automática de fuentes.
 

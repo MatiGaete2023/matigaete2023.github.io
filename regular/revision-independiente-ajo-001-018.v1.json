@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-28",
+  "reviewer": "ChatGPT · agente auditoria_workbench, segunda revisión de contenido redactado por otro agente",
+  "reviewerType": "ai-assisted",
+  "humanApproval": false,
+  "scope": "Cotejo jurídico individual de AJO-001 a AJO-018: supuesto, clave, todas las alternativas, fundamentos y asignación temática. Se consultaron directamente los textos consolidados de BCN y se releyeron los once ítems modificados antes de fijar los digests. Aptitud limitada a práctica inicial; no acredita aprobación humana, calibración ni cobertura exhaustiva.",
+  "sourceArtifact": "question-candidates.json",
+  "sourceArtifactSha256": "5417d98c183e1a09a18fced0d6f4354e380f6bd4955439c0a6f69021f01bc55a",
+  "digestMethod": {
+    "algorithm": "SHA-256",
+    "fields": [
+      "id",
+      "contentVersion",
+      "pregunta",
+      "opciones",
+      "respuesta",
+      "explicacion",
+      "explicacionOpciones",
+      "fuente",
+      "temasRegulares"
+    ],
+    "canonicalJson": {
+      "ensure_ascii": false,
+      "sort_keys": true,
+      "separators": [
+        ",",
+        ":"
+      ]
+    }
+  },
+  "sourcesConsulted": [
+    "Código Civil: arts. 19, 918, 920, 923 a 925, 928, 1452 a 1454, 1467, 1551 N° 3, 1552, 1560, 1566, 1568, 1569, 1683, 1684, 2505 y 2508; https://www.bcn.cl/leychile/navegar?idNorma=172986",
+    "Código de Procedimiento Civil: arts. 90, 255, 261, 301, 303 N° 6, 304, 310, 318, 319, 346 N° 3 y 680 inciso primero; https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0"
+  ],
+  "items": [
+    {
+      "questionId": "AJO-001",
+      "contentVersion": "2",
+      "contentDigestSha256": "10d7ff56c6d08a42b34ea82d9baa285544c9b7366c8475007a35378f2af322fe",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+      "locator": "arts. 1452, 1453 y 1454",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Supuesto de identidad delimitado; no atribuye una sanción única a controversias doctrinales."
+    },
+    {
+      "questionId": "AJO-002",
+      "contentVersion": "1",
+      "contentDigestSha256": "4b54125459de740880e0fdfd96cb5843191fe1f27a9b19c1d83063e2e233e24b",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+      "locator": "art. 1454, inciso segundo",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Reúne motivo principal y conocimiento de la contraparte."
+    },
+    {
+      "questionId": "AJO-003",
+      "contentVersion": "1",
+      "contentDigestSha256": "9257daec8aca3dc8a9a73c5489310400a0dcd56b42483b78a1ae46e227524fb2",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+      "locator": "art. 1467",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Existencia y licitud acreditadas; distingue ausencia de expresión y ausencia de causa."
+    },
+    {
+      "questionId": "AJO-004",
+      "contentVersion": "1",
+      "contentDigestSha256": "c357ef4783fc36019b0df187c4a51d0260cdd628e69c9329068c1a0f2e43c8e3",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+      "locator": "arts. 1683 y 1684",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Nulidad absoluta manifiesta delimitada; contraste correcto con nulidad relativa."
+    },
+    {
+      "questionId": "AJO-005",
+      "contentVersion": "1",
+      "contentDigestSha256": "4c646132d0f8c153321f7e9e143288b5dd76c330148829d8a522b1a9575a3f29",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+      "locator": "art. 2505",
+      "result": "apta_para_practica_basica",
+      "observation": "Regla del segundo título inscrito delimitada; no generaliza a regímenes especiales."
+    },
+    {
+      "questionId": "AJO-006",
+      "contentVersion": "2",
+      "contentDigestSha256": "8224d399ebe29e3bd24a6ae52e5f76779b7739e9ffdd7a12a8688e413b84da99",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+      "locator": "art. 924",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Inscripción subsistente y año completo; distractores revisados dentro del ámbito posesorio."
+    },
+    {
+      "questionId": "AJO-007",
+      "contentVersion": "2",
+      "contentDigestSha256": "0e67d1f0d1995448ff7007021ced0e57343d05d1daf03689881fae28d2a046ca",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+      "locator": "arts. 918, 920, inciso primero, y 928",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Distingue conservación, posesión previa habilitante y despojo violento."
+    },
+    {
+      "questionId": "AJO-008",
+      "contentVersion": "2",
+      "contentDigestSha256": "a20dce64f9c4f2dbc4c1818abf4eb361c6b3c82a21912b3bc59783e30e1ff538",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+      "locator": "arts. 1551, número 3, y 1552",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Corregida la coordinación lógica: cumplimiento y allanamiento son vías alternativas."
+    },
+    {
+      "questionId": "AJO-009",
+      "contentVersion": "2",
+      "contentDigestSha256": "f3ab11a0eef72841c2b319f7f0e9895e500da2f0524141c074471d607b327797",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+      "locator": "arts. 19, 1560 y 1566",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Intención común acreditada; subsidiariedad del criterio favorable al deudor."
+    },
+    {
+      "questionId": "AJO-010",
+      "contentVersion": "2",
+      "contentDigestSha256": "ce3810f1f49c09ce0ee39d20459b1281fe2a0cb495ef016ef6c1163dce71b3ca",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+      "locator": "arts. 1568 y 1569",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Identidad de la prestación; distingue imposición unilateral y acuerdo del acreedor."
+    },
+    {
+      "questionId": "AJO-011",
+      "contentVersion": "2",
+      "contentDigestSha256": "d0eb818ac687276247d5f212e3d05e167af28ec6c3fcbae4bd8b4c3dd28815fc",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+      "locator": "arts. 303, número 6, 304 y 310",
+      "result": "apta_para_practica_basica",
+      "observation": "Categorías homogéneas; distingue corrección procedimental y excepciones de los artículos 304 y 310."
+    },
+    {
+      "questionId": "AJO-012",
+      "contentVersion": "2",
+      "contentDigestSha256": "76f733a196d37205bcdc7d9923f48f363b61ea55712091c1d306ffa7d68a44a1",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+      "locator": "art. 310",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Oportunidad ampliada por escrito; distingue citación y recepción de la causa a prueba."
+    },
+    {
+      "questionId": "AJO-013",
+      "contentVersion": "1",
+      "contentDigestSha256": "a089c5e8e5df897992d173e5eb1e1bed05f373301e9ca198d77e5c0cd5087f8d",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+      "locator": "arts. 318 y 319",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Reposición especial, apelación subsidiaria y efecto devolutivo correctamente diferenciados."
+    },
+    {
+      "questionId": "AJO-014",
+      "contentVersion": "2",
+      "contentDigestSha256": "f267091d37934f0b894b1d531dc97fc458eee35d1ff3fa2ec1e6e499aaafc9b5",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+      "locator": "arts. 255 y 346, número 3",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Instrumento atribuido a la contraparte; excluye documentos de demanda y exige apercibimiento."
+    },
+    {
+      "questionId": "AJO-015",
+      "contentVersion": "1",
+      "contentDigestSha256": "2ceea216e2be13f575ec26a63d0ed9016f2bf5c918703ffe7ed88174a11ea6ab",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+      "locator": "art. 90, incisos primero y segundo",
+      "result": "apta_para_practica_basica",
+      "observation": "Término incidental y nómina de testigos; supuesto excluye ampliación excepcional."
+    },
+    {
+      "questionId": "AJO-016",
+      "contentVersion": "2",
+      "contentDigestSha256": "d05fd6a447c01fb5b8d56578c4af48d3a702df390f3102cebe6e576db2e9a204",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+      "locator": "art. 680, inciso primero",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Procedencia fundada en naturaleza de la acción; no requiere acuerdo de las partes."
+    },
+    {
+      "questionId": "AJO-017",
+      "contentVersion": "2",
+      "contentDigestSha256": "e2d2e9918a7000ee5f63d5f95e8b2b721ce916db164bc5ea76ed5eef77f13ee1",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+      "locator": "art. 301",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Peligro desaparecido y caución son causas alternativas; distractor acumulativo corregido."
+    },
+    {
+      "questionId": "AJO-018",
+      "contentVersion": "1",
+      "contentDigestSha256": "21fefa76db2a60e02b61031c8c0096f27544ec1f28a630380e10c14e34ad8562",
+      "source": "https://www.bcn.cl/leychile/navegar?idNorma=22740&idParte=0",
+      "locator": "art. 261",
+      "result": "apta_para_practica_aplicada",
+      "observation": "Tratamiento de demanda nueva limitado a notificación y cómputo del término."
+    }
+  ]
+}
