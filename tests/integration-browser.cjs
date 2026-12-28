@@ -29,8 +29,19 @@ async function run() {
   page.on('pageerror', error => errors.push(error.message));
   page.on('request', request => {if (/^https?:/.test(request.url()) && !request.url().startsWith(origin)) externalRequests.push(request.url());});
   page.on('dialog', dialog => dialog.accept());
+  async function followLink(link, destination) {
+    await Promise.all([
+      page.waitForURL(origin + destination, {waitUntil:'domcontentloaded'}),
+      link.click()
+    ]);
+  }
+  const studentReady = () => page.waitForFunction(() => document.getElementById('historyNote')?.textContent.trim());
+  // Los botones de preparación son HTML estático: verlos no acredita que app.js
+  // haya registrado sus eventos. Este encabezado lo crea la inicialización.
+  const preparationReady = () => page.getByRole('heading', {name:'Tu preparación, a tu ritmo', exact:true}).waitFor({state:'visible'});
   try {
     await page.goto(origin);
+    await studentReady();
     const bank = await page.evaluate(() => ({size:AJ_APPROVED_BANK.length,
       units:new Set(AJ_APPROVED_BANK.flatMap(q => q.temasRegulares)).size,
       families:new Set(AJ_APPROVED_BANK.map(AJ_ENGINE.familyOf)).size,
@@ -48,19 +59,26 @@ async function run() {
     assert.equal(result.correct + result.wrong + result.omitted, 90);
     results.push('Simulación de 90 con el banco real, corrección ciega y cierre consistente.');
 
-    await page.getByRole('link', {name:'Casos y entrevista', exact:true}).click();
+    await followLink(page.getByRole('link', {name:'Casos y entrevista', exact:true}), '/preparacion/index.html');
+    await preparationReady();
     await page.getByRole('button', {name:'Temario', exact:true}).click();
+    await page.getByRole('heading', {name:'Las 70 unidades del perfil regular', exact:true}).waitFor({state:'visible'});
     assert.equal(await page.locator('.unit').count(), 70);
     await page.locator('.unit summary').first().click();
     assert.ok(await page.getByRole('heading', {name:'Contenido que todavía requiere ampliar'}).isVisible());
-    await page.getByRole('link', {name:'Practicar preguntas de esta unidad', exact:true}).click();
+    await followLink(page.getByRole('link', {name:'Practicar preguntas de esta unidad', exact:true}), '/index.html?tema=REG-DCO-01');
+    await studentReady();
     assert.equal(await page.locator('#mode').inputValue(), 'practice');
     assert.equal(await page.locator('#topic').inputValue(), 'REG-DCO-01');
     assert.equal(await page.locator('#analyticsTopics tr').count(), 70);
-    await page.getByRole('link', {name:'Casos y entrevista', exact:true}).click();
+    await followLink(page.getByRole('link', {name:'Casos y entrevista', exact:true}), '/preparacion/index.html');
+    await preparationReady();
     await page.getByRole('button', {name:'Casos', exact:true}).click();
+    await page.getByRole('heading', {name:'Resolver un caso', exact:true}).waitFor({state:'visible'});
     assert.ok(await page.locator('textarea').count() >= 3);
-    await page.getByRole('link', {name:'Pensamiento crítico', exact:true}).click();
+    await followLink(page.getByRole('link', {name:'Pensamiento crítico', exact:true}), '/pensamiento-critico/index.html');
+    // Su banco se descomprime de forma asíncrona, también después de cargar el HTML.
+    await page.waitForFunction(() => document.getElementById('available')?.textContent.includes('disponibles para esta sesión.'));
     assert.match(await page.locator('h1').innerText(), /Pensamiento Crítico/);
     await page.selectOption('#confidenceMode', 'off');
     await page.click('#start');
@@ -70,7 +88,8 @@ async function run() {
     assert.equal(await page.locator('#summary').isVisible(), true);
     results.push('Navegación y práctica entre preguntas, preparación y pensamiento crítico.');
 
-    await page.getByRole('link', {name:'Preguntas jurídicas', exact:false}).click();
+    await followLink(page.getByRole('link', {name:'Preguntas jurídicas', exact:false}), '/index.html');
+    await studentReady();
     assert.match(await page.locator('#historyNote').innerText(), /1 sesiones/);
     assert.equal(await page.locator('#continue').isVisible(), false);
     for (const width of [390, 768, 1440]) {
